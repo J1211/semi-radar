@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-28T02:23:56Z",
+  "updated_at": "2026-12-28T02:58:45Z",
   "meta": {
-    "raw_fetched": 349,
-    "total_clusters": 300,
-    "cn_ratio_pct": 57.3,
+    "raw_fetched": 341,
+    "total_clusters": 309,
+    "cn_ratio_pct": 57.9,
     "ai_status": "OFF",
     "sources_status": {
       "GN:CN-LITH": "OK(14)",
-      "GN:CN-ETCH": "OK(16)",
+      "GN:CN-ETCH": "OK(15)",
       "GN:CN-DEP": "OK(16)",
       "GN:CN-MET": "OK(16)",
       "GN:CN-CMP": "OK(15)",
       "GN:CN-MFC": "OK(14)",
       "GN:CN-RF_ESC": "OK(18)",
-      "GN:CN-OPT": "OK(15)",
+      "GN:CN-OPT": "OK(17)",
       "GN:CN-MAT": "OK(17)",
       "GN:CN-FAB": "OK(18)",
       "GN:CN-AI_FAB": "OK(10)",
@@ -28,7 +28,7 @@
       "GN:US-AI_FAB": "OK(4)",
       "GN:KT-FAB": "OK(18)",
       "FED_REG(S1)": "OK(10)",
-      "CNINFO(S1)": "OK(20/20)(18)"
+      "CNINFO(S1)": "OK(20/20)(9)"
     }
   },
   "alerts_7d": {
@@ -44,7 +44,7 @@
     },
     "REG": {
       "lamp": "R",
-      "count": 13,
+      "count": 14,
       "label": "法规/关税/反制"
     },
     "FALSIFY": {
@@ -123,13 +123,13 @@
       "top": "珂玛科技：拟收购沈阳晶润66.69%股权 公司股票25日复牌 - 东方财富"
     },
     "OPT": {
-      "count": 1,
-      "cn": 1,
+      "count": 3,
+      "cn": 3,
       "ext": 0,
       "avg_score": 0.0,
       "sum_score": 0,
       "lamp": "Y",
-      "top": "茂莱光学：拟使用不超过3.5亿元闲置可转债募集资金进行现金管理 - 东方财富"
+      "top": "福晶科技：股票交易异常波动公告"
     },
     "MAT": {
       "count": 12,
@@ -159,16 +159,34 @@
       "top": "近期无 S1/S2 硬事件"
     },
     "REG": {
-      "count": 13,
+      "count": 14,
       "cn": 6,
-      "ext": 7,
+      "ext": 8,
       "avg_score": -0.9,
       "sum_score": -12,
       "lamp": "R",
-      "top": "特朗普称将签署芯片出口管制法案，尽管可能引发诸多问题 - 同花顺"
+      "top": "特朗普称不会否决芯片出口管制法案 “可能引发很多问题 但我还是会签”"
     }
   },
   "items": [
+    {
+      "id": "19aded0b183c",
+      "title": "芯片博弈反复，半导体设备ETF招商(561980)连续5日吸金，市场短期为何未交易“国产替代”？",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xLXJJTHZtWjBTVHhhaklJcEVWRTkzSHMwRnBSa2dVcVpobkJ6cVZHcWVseE9PaWQ4eWp3d3hOaTluME0wWWJndndwRU1adXk4LS1PNXEwNm8?oc=5",
+      "source": "Jiemian.com",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "ETCH",
+      "pub_at": "2026-12-28T02:24:34Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Jiemian.com"
+      ],
+      "source_count": 1
+    },
     {
       "id": "001f5c8a8d52",
       "title": "昆泰完成超亿元B轮融资，加速国产磁悬浮分子泵规模化供给 - 集微网",
@@ -314,6 +332,42 @@
       "source_count": 1
     },
     {
+      "id": "00d6abedce6f",
+      "title": "中芯国际(00981)_中芯国际怎么样 - 热门讨论",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kbnVGX2N5c1ZrVC03Y05fcDY4Q3NRb0dHZmlFRTNwTnNVWjlkVkFfTnIxSmQ4M1dtZndIWkVlNjAtMXZNb2QzNUFWX18tckJuWG1SLQ?oc=5",
+      "source": "雪球",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-27T02:35:44Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "雪球"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "92fc9565753d",
+      "title": "12月4日，高凯技术下跌3.28%，解码当前机构状态",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRERaUlNFaU5qOWJHS0tJT1pqRkRXWlhxN0t4MEZUbzRVNFp6cTZlME50V1dWdUhUd2pPRDdfOHFWOTdMcmVQQmFxQzBSdU0ta3B3UXphSkRnUWhrd2huWm15eWJiQ01Ed3UzVDh2MkEzRVFLeEJDRjVpejVlZDBJTUI0OA?oc=5",
+      "source": "www.9fzt.com",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "MFC",
+      "pub_at": "2026-12-27T01:58:46Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "www.9fzt.com"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "7f4b8fa62776",
       "title": "12月18日，富创精密下跌1.56%，解码当前机构状态 - www.9fzt.com",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeW9LUkdrUGZuWk5PakZHNTktTTltT2thZGVwX1JJY0NZYXBzakx5aVhwMG43Tm5xX0ZnSURtSFMyeTEyczNuNkdPOWtVaGpLODdWamFNaVVRME5Pc214TVE0QjY3VGFZc25oeWRlc1BKSGVvQmt6WU5HX2JjNVRGRlBOSQ?oc=5",
@@ -424,6 +478,24 @@
     {
       "id": "f97b87c5ed30",
       "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Z3NWQUhybUllR3QxMHplbEFOSnpMR3FaRGdyT0dHbmZ2Z2hKeWFwWURIRmdyajlyMURvTjh3bklrb0p5MW4wOXdzVVJzWXlTVGlVV0s4RXlLcWdvZkZYZlJ2R3ZXZzZo?oc=5",
+      "source": "中国新闻网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-26T09:01:21Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "中国新闻网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "c75bcd58ded4",
+      "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Z3NWQUhybUllR3QxMHplbEFOSnpMR3FaRGdyT0dHbmZ2Z2hKeWFwWURIRmdyajlyMURvTjh3bklrb0p5MW4wOXdzVVJzWXlTVGlVV0s4RXlLcWdvZkZYZlJ2R3ZXZzZo?oc=5",
       "source": "中国新闻网",
       "tier": "S3",
@@ -950,6 +1022,24 @@
       "source_count": 2
     },
     {
+      "id": "29ab8273effe",
+      "title": "特朗普称不会否决芯片出口管制法案 “可能引发很多问题 但我还是会签”",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2VVdCMXczd0dLeVRkYm9pZmxHbnQ0Vm1kVHhVeFN5WW1GQmFkNXdLNGtwRE1BNmotRDRpMjE5UllnSDBLZTQ0MUZoZk44M3BvLU1tUFpyam1FeF9NbjdkMmd3?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-25T10:53:31Z",
+      "score": -2,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "d715b9af55fa",
       "title": "芯源微：关于持股5%以上股东权益变动触及1%刻度的提示性公告 - 东方财富",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDT0hYLTNHc3ZnaDFyeGVxcEYtVXlMVldtR1JTdHJZVktZcmV1QXY1dVR5cVk5RVlJY2t0V2JmTVV2WVpmdmFTWjRScEZkTkNTWjlJNDBLRWgzTm1KUWxTQQ?oc=5",
@@ -1166,6 +1256,24 @@
       "source_count": 1
     },
     {
+      "id": "2d54809c5b63",
+      "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - Canon City Daily Record",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95dXp0WTF2bHZ2ZGtJVlF5alVhUHhBNUlHMjhxeEZEWDFjOWJqdGZfZUFOajdteXA1OEU0NWVfVUk1eGhsS1pkcVpieTY2dVNJME9pSTUwdG04aFptZFducXZSdEctQTFIdWpleERNY3lNdURIT0diUk9n?oc=5",
+      "source": "Canon City Daily Record",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-25T03:15:15Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Canon City Daily Record"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "002bd5d8c813",
       "title": "美国收紧芯片出口管制后 二级GPU市场迎来供应冲击 - 财联社",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOMG9Db3p1bUdfWUpSZHp5ZzhqaEI3VmNxWkxZTnRYNlRobXByd1F5T0tPNTBJVFFZSWFfLUxDWU4tQnR1UGRBaQ?oc=5",
@@ -1219,24 +1327,6 @@
         "凤凰网"
       ],
       "source_count": 2
-    },
-    {
-      "id": "29ab8273effe",
-      "title": "特朗普称不会否决芯片出口管制法案 “可能引发很多问题 但我还是会签” - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZ2s3anc5YURlTHNmcFdaOUlBaG9Fd2JCVmM0cG55dEpYV0pHOS1YWHBoR3RBR1JKMHJKUjk2bVNHNDdLTXl5QUo2NjBXSE91c2ZzS2gxYjZhczJZcGtrYll2U2FQZw?oc=5",
-      "source": "东方财富",
-      "tier": "S2",
-      "region": "CN",
-      "sector": "REG",
-      "pub_at": "2026-12-24T22:53:25Z",
-      "score": -2,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "东方财富"
-      ],
-      "source_count": 1
     },
     {
       "id": "7ae1947dd051",
@@ -1891,6 +1981,24 @@
       "source_count": 1
     },
     {
+      "id": "396017b94bad",
+      "title": "要闻分析 - 是否签署芯片出口管制法案？特朗普表态",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQSUwxUWJXOGF6RWRaenZVOVJVTHViQ0J2U2p2T2M2eTdxZmd1VHFuamstWm1XLWpPdmFGcXZ1NllHVkpGQ2hreGc3QUpScktDRlM4TWxBQlI5UGJSaVlnYXVlM2hVQWdtS2dpX0F6U1U4ekdQQ2FWa2xpY014TWJWa2NiSEd0NkoybHgtZ0VlbmhBNnJ1NUxEUEppT21OeklCUW9LZnVNRjU3ZGtwUXRnV0JfUWw2VTluSXprME9DMzlKNmkyLVF2emI2MzllSllidEwyNnVGZGF4X1YyRHpwMktyQUwtYVpoZFZGNTR1RGR0RGd1ZTE2TFB3ZFZMR3pLbEE0NUs2RnFTT3dPRmE2cHZQNDdoak9NMGpISFlGck5ramZQdGlmVkYyd2l4QnRqMkJqenpIa2F0RHU4cWVUX1RnbThobzA0eXdQWWNmWjlzd2EzOExsaEN1NmxmQ1pIS1FzMHh3aTUzdmh5dnNlU2JKWUtGQQ?oc=5",
+      "source": "RFI",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-23T20:36:08Z",
+      "score": -1,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "RFI"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "e2a1b56dd7df",
       "title": "SK hynix: Why 3x Earnings Is Not Cheap (NASDAQ:SKHY) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUM3MlJBekVnZFA1TllIWDE4LTJfOTZSeml4MHRMX2hYaWZmVGRVVTNlQjNMZXVCSHVvbWh5VG9LaGFCSEdiZXNHcWJDNi1XbzBiWmZDOUlOZElzeTdnR1hsNWRKYnB0VWRNeVhJcmliRjlkc3p3NEtjNTlIQjNIbF9VN0c?oc=5",
@@ -2038,6 +2146,24 @@
     {
       "id": "18a51068c0bc",
       "title": "正听 | 美“最全”出口管制法案因何不得人心？ - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sMENkQjlWRnIwV1d6UHprTlBNcVM4N3M5eEdqVEdFSDFMbGs5UWVzQms0MUJiaDZtd29mOXZacVpDWTA3aWtLNnN0T1dmbzE2OGxDakgxR0lDempZM0FGYUNaeW5rYTU5cW9yQXYwWDg?oc=5",
+      "source": "中国科技网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-23T17:01:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "中国科技网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "d8c89019361c",
+      "title": "正听 | 美“最全”出口管制法案因何不得人心？",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sMENkQjlWRnIwV1d6UHprTlBNcVM4N3M5eEdqVEdFSDFMbGs5UWVzQms0MUJiaDZtd29mOXZacVpDWTA3aWtLNnN0T1dmbzE2OGxDakgxR0lDempZM0FGYUNaeW5rYTU5cW9yQXYwWDg?oc=5",
       "source": "中国科技网",
       "tier": "S3",
@@ -2856,6 +2982,24 @@
       "source_count": 1
     },
     {
+      "id": "f0a6681b96dc",
+      "title": "福晶科技：股票交易异常波动公告",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54TUs5RTNJQUZpc0F3Y3FYUTctd0ZHUnpnanpIOE5sY1FwS3RMWFNwUHNRLU1BR3pfTllpQ19wenRnRUpfOEMxcVhIejNuZXlnQmRkNExORjg4YjV5d0tpUg?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "OPT",
+      "pub_at": "2026-12-22T20:14:55Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "12cada617d6c",
       "title": "茂莱光学：拟使用不超过3.5亿元闲置可转债募集资金进行现金管理 - 东方财富",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oLXhLQkVPWEl2QVpfYXNUMHU1WGg3djJabHN1bzVsZUVRdEZwZFd0SXlBRHVoZVdqdDAwODJFblIwbzBxVXJtZ2dIYU1ua3Z2N1hjNE9MR3dlVDJ4cndvZQ?oc=5",
@@ -3129,6 +3273,25 @@
         "同花顺财经"
       ],
       "source_count": 1
+    },
+    {
+      "id": "d294afc4216d",
+      "title": "茂莱光学成立赋芯科技公司，含半导体器件业务",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mSlNFYUxFN2VhdzBUb0p0T1p0SzlNYU10cEc0Nl9TQ3BoTnB0Ukg1LWplWlpZMDN0UWd0Y05jOWZiM0VLblFmZjk4Slc0VjJkRzlsMDhBczFtREVfNGo2Rg?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "OPT",
+      "pub_at": "2026-12-22T11:57:44Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富",
+        "凤凰网"
+      ],
+      "source_count": 2
     },
     {
       "id": "084fbdec3dc2",
@@ -3451,24 +3614,6 @@
       "ai_summary": "",
       "sources": [
         "BigGo Finance"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "d294afc4216d",
-      "title": "茂莱光学成立赋芯科技公司，含半导体器件业务 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TdDNQWEhaWkdOcExJdjhnbmlPaEVSMGdDcTU4SnhLSnhIZERUcjNTcFVuSnhEZkhSRmE1UTI0aG1ZcmZXTGgxMzl0V04?oc=5",
-      "source": "凤凰网",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "OPT",
-      "pub_at": "2026-12-22T05:45:02Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "凤凰网"
       ],
       "source_count": 1
     },
@@ -3883,6 +4028,24 @@
       "ai_summary": "",
       "sources": [
         "搜狐网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "e3731fa84290",
+      "title": "[News] U.S. Senate Clears Semiconductor Export Curbs in Surprise Move, House Vote Expected Monday",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOekNJb1Vybl9HLVN0VU5mdkMxQ3pkaDJPdzEyMHdVS3NVT2dBVm92MGJMekFMdFlwenh1ZHNRTmVoVmZnbF9ta1NfUy01N0dQNVRpZmZTWWNuVW5ZTGFSUXVMalY3TUpXekd2VTA3RkJnVUtDSDZQSFFmcWwzaEh6OGc4aXB3ckx6SHJoRks3dF90cTRrVVdNU3FWOWYyNU9Jal9PM3pfNzgxbm5McXRkVlNoblhaQ3VweTJBU2JsS2VzWnRzTGxuMlpPNWJ4Xzg5Q0pHSm43QkZQSVUzNEFJYnEwVS1JaG13TDJVU0xla1FBRU9qRTFN?oc=5",
+      "source": "TrendForce",
+      "tier": "S2",
+      "region": "US",
+      "sector": "REG",
+      "pub_at": "2026-12-21T04:34:48Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "TrendForce"
       ],
       "source_count": 1
     },
