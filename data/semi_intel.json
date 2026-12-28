@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-28T12:55:26Z",
+  "updated_at": "2026-12-28T19:19:28Z",
   "meta": {
-    "raw_fetched": 338,
-    "total_clusters": 350,
-    "cn_ratio_pct": 57.7,
+    "raw_fetched": 339,
+    "total_clusters": 364,
+    "cn_ratio_pct": 57.1,
     "ai_status": "OFF",
     "sources_status": {
       "GN:CN-LITH": "OK(14)",
       "GN:CN-ETCH": "OK(15)",
-      "GN:CN-DEP": "OK(17)",
+      "GN:CN-DEP": "OK(15)",
       "GN:CN-MET": "OK(18)",
-      "GN:CN-CMP": "OK(17)",
+      "GN:CN-CMP": "OK(16)",
       "GN:CN-MFC": "OK(14)",
       "GN:CN-RF_ESC": "OK(18)",
-      "GN:CN-OPT": "OK(16)",
-      "GN:CN-MAT": "OK(14)",
+      "GN:CN-OPT": "OK(15)",
+      "GN:CN-MAT": "OK(17)",
       "GN:CN-FAB": "OK(18)",
       "GN:CN-AI_FAB": "OK(8)",
       "GN:CN-REG": "OK(18)",
-      "GN:JP-MFC": "OK(5)",
+      "GN:JP-MFC": "OK(7)",
       "GN:JP-MAT": "OK(18)",
       "GN:JP-LITH": "OK(18)",
       "GN:NL-LITH": "OK(17)",
@@ -44,7 +44,7 @@
     },
     "REG": {
       "lamp": "R",
-      "count": 14,
+      "count": 13,
       "label": "法规/关税/反制"
     },
     "FALSIFY": {
@@ -87,8 +87,8 @@
       "top": "西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目生产半导体用12英寸硅单晶抛光片及外延片"
     },
     "MET": {
-      "count": 9,
-      "cn": 9,
+      "count": 8,
+      "cn": 8,
       "ext": 0,
       "avg_score": 0.0,
       "sum_score": 0,
@@ -132,10 +132,10 @@
       "top": "福晶科技：股票交易异常波动公告"
     },
     "MAT": {
-      "count": 15,
-      "cn": 14,
+      "count": 16,
+      "cn": 15,
       "ext": 1,
-      "avg_score": 2.2,
+      "avg_score": 2.1,
       "sum_score": 33,
       "lamp": "G",
       "top": "大宗交易：西安奕材成交2703.20万元，折价20.09%（12-28）"
@@ -159,9 +159,9 @@
       "top": "近期无 S1/S2 硬事件"
     },
     "REG": {
-      "count": 14,
+      "count": 13,
       "cn": 8,
-      "ext": 6,
+      "ext": 5,
       "avg_score": -0.9,
       "sum_score": -12,
       "lamp": "R",
@@ -243,6 +243,42 @@
       "source_count": 1
     },
     {
+      "id": "d156073b6f66",
+      "title": "富创精密(688409):北京市中伦律师事务所关于沈阳富创精密设备股份有限公司2026年第五次临时股东会的法律意见书",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwT1BmYUpVbTJzMnhjdlZ6Zl9NeEtvamVJUzljLVpCV3FLXzZLMnEwbHVNWGlxT1IwVzc3SU5wSldLSmpYOWxJWUZwYTlYcUhZVFdpcHd3?oc=5",
+      "source": "中财网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "OPT",
+      "pub_at": "2026-12-28T10:26:44Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "中财网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "09fce75ca43e",
+      "title": "富创精密(688409):2026年第五次临时股东会决议",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWjZpUTdYQ3RWMHBfZms1NXB0eVNnTXlDemU4ODlxQkJjV2NpemVINWtHTHg1TGhaQkV0X3VuWXEwTWg3aHJwR0lUR0psdjdLZkRBMDdn?oc=5",
+      "source": "中财网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "OPT",
+      "pub_at": "2026-12-28T10:26:42Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "中财网"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "9cb602c38a33",
       "title": "大宗交易：西安奕材成交2703.20万元，折价20.09%（12-28）",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Lbmpnb2R3bHZTUXRHY1dWeVZtQU1raVR2WXVkWEZNQXRBZE9CY0tyWjJONVZGX1pDaFRoSFFoa3JzdmhSMWJUTVZVQkh3RUJaYURmNWxkWjdtdDZmZUtLQjVqODdQQQ?oc=5",
@@ -274,9 +310,10 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "东方财富"
+        "东方财富",
+        "财联社电报"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "8cbfe1826705",
@@ -293,6 +330,42 @@
       "ai_summary": "",
       "sources": [
         "搜狐网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "e54c21b89bb4",
+      "title": "MATCH法案将生效：科技限制从芯片延伸至设备",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0akh5X2hrTndqNzJxTnIxWmMxY0Nkd1lnOE9ac041c3NuLTNjVWN4ZXJaWlNkc1RGQVVINGdJZGZuR1V4YzFKNHI4MXNleC1idmRfM2hSaXFMQ3ZqQlZqSmlR?oc=5",
+      "source": "财新",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-28T06:05:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "财新"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "18f4bd6e149b",
+      "title": "西安奕材-U大宗交易成交248.00万股 成交额2703.20万元",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5welRQVXNYM3gyQmIwOFBtMThoSTFnU19rX2tzOTNKRmxGWERYY3lfX3Q4UzdoaFlhOXpWUFVSVExDZWw3eGdYTGhVUTRUY0UwczZZQWhHSUpLLWpIckxQUEN3WkZOQQ?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "MAT",
+      "pub_at": "2026-12-28T05:43:41Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
       ],
       "source_count": 1
     },
@@ -473,6 +546,24 @@
       "ai_summary": "",
       "sources": [
         "北京日报"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "2b7193d31d06",
+      "title": "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkxZUWRTMWdJamJjT1VMSHQwaUJPT2swRlo4R1FVX2VnQ0ZXellGX09EWEdCOGlhZVBNTDF1MGFselhPT09SbmNPVGRhbUxEV2dFcThNTktNVENFYjJNQmdvajRabXV3Z1hkeUhNN3hPZ095NmtiNzlxVTJ3OUdDQXl4ellOMDdrWDZBbXZXWG5XQ0UxcWt6TFRyLVVGWTM1T1E?oc=5",
+      "source": "Yahoo Finance",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-27T23:12:02Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Yahoo Finance"
       ],
       "source_count": 1
     },
@@ -693,6 +784,24 @@
       "source_count": 1
     },
     {
+      "id": "5dc6eaeeddb3",
+      "title": "芯源微12月25日下跌6.89%，主力宝解析未来趋势",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0hTNnNyZlhOZnNoOE1vZmJlQ0hsVWM5TjZIVkFSMm5PX0hXOUx2UWxxZy01LUM1ZFBIZE1WMnVScWpKYWdPRGRjZW11dDFJZzl4UFN2N2hETUhMSkszUnJtX09JaDdfSUZzdlhFLUd3V2EwR3RRRDhaV1hQUF9UUjc2Yw?oc=5",
+      "source": "www.9fzt.com",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-26T13:53:09Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "www.9fzt.com"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "e27cac10cbc7",
       "title": "京仪装备拟投约11.55亿元建高端半导体设备项目",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95OGtIYVJ2TDRFa29jQkpmTUtXd0xjQXR3NG9MUzlBaWVvaE9kZ3c2M3JGRVFEWWlzOVlzaHFFZlF5MFdOalFNeDl3Sk5tVW1fODRYdERVYjFMU1h2QzdzZnlhLWpzQQ?oc=5",
@@ -779,6 +888,24 @@
       "ai_summary": "",
       "sources": [
         "Moomoo"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "4771cdf88ab4",
+      "title": "Nikon Corp (7731: TYO) Stock Price & News - Google Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85SWVtNVg3eGR1WGZ4Y1o1QVFzek5oRVpzOXZQdlljZVJWQ0xNNFhGTUVOam1tNGdON2djTUU0b0N6NW1HcnZVOW5nM1hUalNZR2YxMHZOMnZNWU9lQTNPRA?oc=5",
+      "source": "Google",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-25T23:55:06Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Google"
       ],
       "source_count": 1
     },
@@ -961,6 +1088,25 @@
         "巨潮资讯"
       ],
       "source_count": 1
+    },
+    {
+      "id": "f57d82222d52",
+      "title": "157亿！西安奕材“武汉+合肥”双线扩产能 加码12英寸硅片",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOOEFZbW50OVJfckdWWjd2VG50bFVjd0hoRFdVZEI4YTU3MFlKQWRZQUQ3S2RuUjU0TWRrY0t5QXNHWG9kLXVHQTZiWl9wZ0J0Mlk0LTJwbnNkZ2VNeVdRUlNDbFlWM1VIdkpRVXJDMGNNdw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "MAT",
+      "pub_at": "2026-12-25T15:52:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富",
+        "财联社"
+      ],
+      "source_count": 2
     },
     {
       "id": "fca19317e012",
@@ -1711,26 +1857,8 @@
       "source_count": 1
     },
     {
-      "id": "f57d82222d52",
-      "title": "157亿！西安奕材“武汉+合肥”双线扩产能 加码12英寸硅片",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NUWkyS1ZhcEZDa19udnBNRVYxTTFVNEk1d21YUllsSy1wLXhibnF2dWtoWG92NzZBRUhwNzR6UmtfWWsxQjAyeA?oc=5",
-      "source": "财联社",
-      "tier": "S2",
-      "region": "CN",
-      "sector": "MAT",
-      "pub_at": "2026-12-24T14:27:00Z",
-      "score": 3,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "财联社"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "55de904e5796",
-      "title": "半导体晶圆厂建设推动微纤维过滤介质市场增长，需求有望延续至2035年 - 新闻和统计",
+      "title": "半导体晶圆厂建设推动微纤维过滤介质市场增长，需求有望延续至2035年",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNl9XdFlrQnh3M2R1dHlTMVVjOWFoTE5Pd0c5WGRNRkpsaERLQ1diMFlXandZR2lOOWhQR0IyenZBX3lTc0VBSWcwbmdESV9jV09qTDNGTmxSdmV0NUJzcjZHMnNHNTcxVFZab0s2ZHhFNkFBUUwxTmZ6NmdHMHdRbjdLSmhRMXlBaTRqSUh3WThVNUd3cFViN3I5Q3U3dnd1TDJ0RlpJRzdPbHl4WERjUGpZd3N1c29hb1JVWVV6OHVSWkVYZndVMmJB?oc=5",
       "source": "IndexBox",
       "tier": "S3",
@@ -1856,6 +1984,25 @@
       "source_count": 1
     },
     {
+      "id": "bcd7d717cc8a",
+      "title": "珂玛科技：拟收购半导体设备石英零部件制造商沈阳晶润66.69%股权，股票明起复牌",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FdThVYWR4WEROWmhTYWJyUENuRFAyQkloWk5aa2ZQS3pHZDNQU1RfVWJxUks0X2VmdDZuWHNfQ2dPdE9wSEU1RFl6d19SMnkxVlhjMktBUGlpNE9TV0JkTA?oc=5",
+      "source": "36Kr",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "RF_ESC",
+      "pub_at": "2026-12-24T11:03:23Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "36Kr",
+        "TradingView"
+      ],
+      "source_count": 2
+    },
+    {
       "id": "be71745f553d",
       "title": "华海清科：董事会审议通过《关于公司建立企业年金的议案》",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51Rno4eFZhempNSHF3eURnLUNkZW5ndmNnZ3RGUlJlbTlUUG05QjdvZmU4MnlMcmhwV2VWeFZCV090SW50SUhWbFR6bkljRk9jRzdncmtqR1g0Nmh5YjdnLQ?oc=5",
@@ -1872,25 +2019,6 @@
         "东方财富"
       ],
       "source_count": 1
-    },
-    {
-      "id": "bcd7d717cc8a",
-      "title": "珂玛科技：拟收购半导体设备石英零部件制造商沈阳晶润66.69%股权 股票明起复牌",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2T0tzMlpSWmhGcTQwSXFIel9mbEQwTHZzdDJSM0pWclJXX3hPb3I4eExERy1jQm1Pbld1d3dQdllUcU9HblR3UjI4NHdycGtyaEhyaXVqelVoMTZOMFlQYzNqN3FjNmlibFlF?oc=5",
-      "source": "TradingView",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "RF_ESC",
-      "pub_at": "2026-12-24T11:00:03Z",
-      "score": 3,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "TradingView",
-        "36Kr"
-      ],
-      "source_count": 2
     },
     {
       "id": "5df9b91e6835",
@@ -2528,6 +2656,24 @@
       "source_count": 1
     },
     {
+      "id": "49f92fa135bb",
+      "title": "Congress Is Sleepwalking Into War With China",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mMlN6ZDh6LUgzQmxVWV9wMWVwTUN4SUhTbGFDb1NmcXFCQ0xCemxCU3llTEZZTUp0T09Nc1ZISElBdHNPaENnQjhzRFQ4UGd5VUdYVjZ2OXVqdzJQTXJZdVRqN19rdmJYU0NxSVEtVEJrZUJWcXFtWkFTQQ?oc=5",
+      "source": "SemiAnalysis",
+      "tier": "S3",
+      "region": "US",
+      "sector": "FAB",
+      "pub_at": "2026-12-23T14:03:11Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "SemiAnalysis"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "8a4c1ddb78d5",
       "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtekF3dkxPOHJJZFk3WElmTEtqenBYdTk1cEhZZVBVaW0ybmw3X1JyWVdIaDFfRmdRMVJsMHItNTBPZ3haYXQ0VQ?oc=5",
@@ -2615,6 +2761,24 @@
       "ai_summary": "",
       "sources": [
         "中国基金报"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "74172601e23d",
+      "title": "ASML sends blunt warning as Congress targets its China business",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0FLU1hBNVZBaXJWZUx3RGRiSk1FbWs0ZTBPQi1YU043dFA3czRwMFpoUUpFOENVdHZSRk1MTXlQMHBncEJEaEF0cGdfUTYyTHRid2NPZFBkUEFjNXdhTjB2S0ZJN28xOWV2eEhsNDFoQnpVSGRfMXJHM2UyZzZJVW1CMkhaQQ?oc=5",
+      "source": "TheStreet",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-23T12:37:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "TheStreet"
       ],
       "source_count": 1
     },
@@ -3732,6 +3896,26 @@
       "source_count": 1
     },
     {
+      "id": "d4a270072f20",
+      "title": "Shortage of Precision Semiconductor Parts; Lead Times for Some Japanese Components Reach 40 Months - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVExpYlJrbzBtUjZfeUg3bnFWVUNJMFl3Q0xXdGNoQ2x0aG5GYXFpVmdESjVhNnRmTTNOUExzcGdsV2dGcFdENWE0ampKT19hOTdRTVIxY3ViXzdodm16Zi1n?oc=5",
+      "source": "재경일보",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2026-12-22T11:00:08Z",
+      "score": 0,
+      "flags": [
+        "PARTS_TIGHT"
+      ],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "재경일보"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "9b2dca27f72f",
       "title": "杭州昆泰磁悬浮获得超亿元融资，深创投领投！",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vMnNnbTc2WDNodl9QelhuSUx4Szg2NWJCY2RMSGFzU2ZuZFZXb29NOUNmNDdPZXduTDBpOHNjYmQxczVMVm1HbmFyeW9sUklmUlo3REMtcFFkWFRIVFVuT3VDNlItN0ZfQmlV?oc=5",
@@ -4106,6 +4290,24 @@
       "ai_summary": "",
       "sources": [
         "Anadolu Ajansı"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "55f5fbc063d7",
+      "title": "美国众议院全票通过法案，收紧芯片出口管制",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TE1ibkxGeHJHck9WVzl0cHBSdkhlaTNwVEYwQUtfWC02ZzhjMG5kZHlLczRLd1VtNEhsdER6MzZmcmd0bGZQbXJkYzNMM1ZhZ0VUWGI3Y2Uxd3VQMFVXVm1HbnZtdGl0ckE?oc=5",
+      "source": "纽约时报中文网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-22T01:42:21Z",
+      "score": -1,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "纽约时报中文网"
       ],
       "source_count": 1
     },
@@ -4579,6 +4781,44 @@
       "source_count": 1
     },
     {
+      "id": "a5b01dd9f09b",
+      "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVml0MG1HVjhUcTFkbHVBM3QtZ2JLNEZOdzNpaEN2RWEtODJvUlI5WTYzVi1pd3VwdkhGNW91cWFSV0tBQlJ3SUNUYU9nQTZuZjZSekhiVEtWRHBCeUtKTmxPUDVyY1ZUOWhmVjRReS0ybEcybnlwMGM4cVh6NjdNVFVjTngtRjdET3htLXd6d2xLZUZodGpKV09iSmhZNWZ5ekFtbA?oc=5",
+      "source": "The Defiant",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-21T02:34:59Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "The Defiant"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "b698a503fb04",
+      "title": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLXhkdzZuWjE2TXBFaTdURFh6VjREaXdjbjFXckpfOThBX2F3SW5nNmIzejJmZ2JJYUlCUi1LaEswNGpXUWN5bEhOeTFmUXRwcGJVZ1NJLXVJZm4tX2tmWFhBODlfemRXeWpmdVJUN3RHdTJTdDEzVHRMb3ZFZk1ncWowRU1TQVFaS3Uyd0ZVbnZLTjAyVHFTdXJ3TFAxbWlJOWpTWk5SdDVxeVFmSEFRaGpRbS15a003WGNSUmp2blA2alBwWDJ2Z1Z3NzRDUkszLXhhTGJ2bHZnQU9fTmUtTEIzYWwzQjR6a2ZwYXRiVUdYbUE?oc=5",
+      "source": "TrendForce",
+      "tier": "S2",
+      "region": "JP",
+      "sector": "FAB",
+      "pub_at": "2026-12-21T01:33:47Z",
+      "score": 3,
+      "flags": [
+        "PARTS_TIGHT"
+      ],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "TrendForce"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "ea75e5995250",
       "title": "MFC全球性缺货已蔓延至晶圆厂，国产加速替代",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMlprc05TOEdWNXc3dy1fQ0lQVGFaUU5nTUFXa0h5Tk5yWDRqbTZyUFZwR3dvaTlBSDRmSzZGbU5sdE0yNkpkSjc2Q09ZUVkwVGVCLU5QOHNWX1JkUFl3VVg2UHlodUpfWlVJUkptNGdaVG15bndlemZYamNxQVdVakRLZFFESXFSVC1oZmhucFhxdEtKUEktZV9halJYS3MxeDdlODgxQ2hUWEtJU2pCMWJvbG1UUVNYM05neDRVcFJSR2NRTmRFM1VrMTFyRWlRX01wYlE2eGxpcHNRR29vaFdRLWxvYVBrVTBTUHFQREh0TmNrTzlOMV9sT0xtMkU?oc=5",
@@ -4629,24 +4869,6 @@
       "ai_summary": "",
       "sources": [
         "BigGo Finance"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "a5b01dd9f09b",
-      "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVml0MG1HVjhUcTFkbHVBM3QtZ2JLNEZOdzNpaEN2RWEtODJvUlI5WTYzVi1pd3VwdkhGNW91cWFSV0tBQlJ3SUNUYU9nQTZuZjZSekhiVEtWRHBCeUtKTmxPUDVyY1ZUOWhmVjRReS0ybEcybnlwMGM4cVh6NjdNVFVjTngtRjdET3htLXd6d2xLZUZodGpKV09iSmhZNWZ5ekFtbA?oc=5",
-      "source": "The Defiant",
-      "tier": "S3",
-      "region": "JP",
-      "sector": "LITH",
-      "pub_at": "2026-12-20T15:35:03Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "The Defiant"
       ],
       "source_count": 1
     },
@@ -5160,6 +5382,25 @@
       "source_count": 1
     },
     {
+      "id": "e1a4d67f6b83",
+      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yNEluUlJZTVRMbXZoTWhzZnZnVU1pcTVkbUtjd1lfX2FlTzlZYk5tSENnRk90T1hzc1FNSHFtOTJUa0sxUXh0dlBSVkFRUQ?oc=5",
+      "source": "36氪",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-17T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "36氪",
+        "36Kr"
+      ],
+      "source_count": 2
+    },
+    {
       "id": "21c476233d12",
       "title": "HORIBA mass flow controller shortage reportedly threatens chip equipment deliveries - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEdzZGZxSXBOZERkZEdSVmJXZ2xUcFlxeGVFaEVJY1NpVnlCY3RBOUhwV3Ztc09fc0FXZ3BEdURMUGVYTGNMQzRrVkMtSkxHV3djN2oxZ19TbmVQS1NhQjdrZkNCQm04ZW1wcmdlWjBack1UVDBLVDgxWWNJRlUzQlNNX3NRUQ?oc=5",
@@ -5194,24 +5435,6 @@
       "ai_summary": "",
       "sources": [
         "South China Morning Post"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "e1a4d67f6b83",
-      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yNEluUlJZTVRMbXZoTWhzZnZnVU1pcTVkbUtjd1lfX2FlTzlZYk5tSENnRk90T1hzc1FNSHFtOTJUa0sxUXh0dlBSVkFRUQ?oc=5",
-      "source": "36氪",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "FAB",
-      "pub_at": "2026-12-17T08:00:00Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "36氪"
       ],
       "source_count": 1
     },
@@ -5410,6 +5633,24 @@
       "ai_summary": "",
       "sources": [
         "Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "e81c2d0de2c2",
+      "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5",
+      "source": "24/7 Wall St.",
+      "tier": "S3",
+      "region": "US",
+      "sector": "LITH",
+      "pub_at": "2026-12-15T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "24/7 Wall St."
       ],
       "source_count": 1
     },
@@ -5773,6 +6014,24 @@
       "ai_summary": "",
       "sources": [
         "TechInsights"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "80ecab5051a9",
+      "title": "Assam CM holds meetings with leading Japanese semiconductor and engineering companies in Tokyo - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbTJIWWk1UEotdTZJcXc1SkJDbFA5YVV4WXVCUl9KdDZxYnAyMDJqcDdvNzExb0Z4QTVmMDRxVk5KNWdYdU9FUHJCRk1QSVdEWVd5ZlVqZ2ZuemxGa1VlLXNnN0JWdWVJSjJnazdTTGRBRXI3MTA3ZmhuZGZtWXpEc0NvVXJEWF9RdGR6VTlVeno1bDMtUEJNYkM2STctX1hIZDhkdHRaYnJMYzMxLXhYQlFlOEFOTDNlRXpmdnNXUUJvbjBOUHJrbkR3VnB1cmt10gHUAUFVX3lxTE40YUdKZ2ZNYTl3b3lWQUdTNF9UVHVuOFBSc3pEa09QeUpoWF9JV0RFTmp2UW14WGtIR0VtdlFrQzFUb1hyYWpBNlo5VU9FWmFESVNrVW1oVmxwLUxkZlI3eUN3dTU5RE8yUmlFUjFtS1BXeUxyNGRJYXBFRVlLR3VJbnBZb29WbUlPVERPWXEyb2pIQjVYUDVyTDRxRTRQVnVBcHZneGVlVUcza3l2cGFBTmt5X2REdFJYTi1oWDBEdXlmOWF4cXlLdHFtTGM0ZkQxei1Q?oc=5",
+      "source": "The Tribune",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MAT",
+      "pub_at": "2026-12-10T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "The Tribune"
       ],
       "source_count": 1
     },
