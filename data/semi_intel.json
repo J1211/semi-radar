@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T02:58:45Z",
+  "updated_at": "2026-12-28T03:03:59Z",
   "meta": {
-    "raw_fetched": 341,
-    "total_clusters": 309,
-    "cn_ratio_pct": 57.9,
+    "raw_fetched": 322,
+    "total_clusters": 313,
+    "cn_ratio_pct": 57.8,
     "ai_status": "OFF",
     "sources_status": {
       "GN:CN-LITH": "OK(14)",
@@ -13,7 +13,7 @@
       "GN:CN-CMP": "OK(15)",
       "GN:CN-MFC": "OK(14)",
       "GN:CN-RF_ESC": "OK(18)",
-      "GN:CN-OPT": "OK(17)",
+      "GN:CN-OPT": "OK(15)",
       "GN:CN-MAT": "OK(17)",
       "GN:CN-FAB": "OK(18)",
       "GN:CN-AI_FAB": "OK(10)",
@@ -23,7 +23,7 @@
       "GN:JP-LITH": "OK(18)",
       "GN:NL-LITH": "OK(17)",
       "GN:NL-REG": "OK(17)",
-      "GN:US-REG": "OK(17)",
+      "GN:US-REG": "ERR(429)(0)",
       "GN:US-FAB": "OK(18)",
       "GN:US-AI_FAB": "OK(4)",
       "GN:KT-FAB": "OK(18)",
@@ -2180,6 +2180,24 @@
       "source_count": 1
     },
     {
+      "id": "3bc6d61b1e4e",
+      "title": "ASML Stock Alert: Why the Match Act Could Be Bad News for ASML and Its Peers",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNJekZfcjVJN3Rvck54UFhvUVBmdHhLUl8ydjBNQk9pdVBWNFQ1NWZvLTZCRXpVVjF6azBHWFAtNTVQcHZNNnVJODBMaE51d29XNEMwUWc3ejdxSFI1R3hVekUxUG9EZFduNHFZTHkxelU4Y25oZk0wVFZHZ0pBNkpPczBfSDZUM1RyZWhSNldKTjJjaWRqeG1KRGs1VjZfeDY3emZFZVVPSFdmTmhneTMwbG9Dd0Q2cm84?oc=5",
+      "source": "Barchart.com",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "REG",
+      "pub_at": "2026-12-23T16:52:18Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Barchart.com"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "f916b99bd18b",
       "title": "视频 Pécsi MFC U19 - Puskás U19 (1-2), U19 National 2023, Hungary - Forza Football",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xajN6b0p5N1NSbHB0TDhZUF96MlFQZ0FwRzYzaG9sb2NIazlYa0pHVXNoRXk4bjZjc1I0ODFkbkZrM0ZCSUZPaXVDUGR2b0Ewc005LUphZkR0UTBVV1VvNEFBVXJBZUpYTFBjNjlOUWZWRmlCWEItVGU0N2twWlk?oc=5",
@@ -2340,6 +2358,24 @@
       "ai_summary": "",
       "sources": [
         "搜狐网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "261f0c43e6c6",
+      "title": "华虹宏力拟使用75.01亿元募资，增资两家全资子公司",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zN1FvWV96SFUxNGtsMDJvSVpQMnlDVXBMRjZzME0zdHp1QUx3UVJ4aWZ6aW9mM0dzYjNfLVBmWHFLOHJITHc0R1JoRE1lTnBzZjdkRlVWTlVMMlBWX0tCODJETlhLSFhuQzJWVXJsNG1zOTI2NDBiUC13?oc=5",
+      "source": "中国基金报",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-23T12:46:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "中国基金报"
       ],
       "source_count": 1
     },
@@ -3326,6 +3362,24 @@
       "ai_summary": "",
       "sources": [
         "Reuters"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "b0be45ee9ecd",
+      "title": "ASML Sticks With 30% Expansion Plan Despite China Sales Risks - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFdUa2d0Z3BVN20zbjFKQzVWblp0N1I0aGdBQVlpa2xXU19TVFRGUVJCdVdEYTN1cEpSc3hEQkFOZ0Jic0VmS3RfeFNIbC00N3BfMnRQTDhGNkotYndPaDBkZHo4ZnlCMk03SnppQUhkLVZJejIxbVhDNUdFZXdEMlQtUTlHajlDN0VaNFVqUGFiUmRJY1dZUGJR?oc=5",
+      "source": "Yahoo Finance",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-22T11:24:44Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Yahoo Finance"
       ],
       "source_count": 1
     },
@@ -4354,6 +4408,24 @@
       "ai_summary": "",
       "sources": [
         "조선일보"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "66df01f4c5a2",
+      "title": "高盛微升中芯国际H股目标价至157港元 维持买入评级",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vS1NTU0pZaXJDUkVfd1Mzc0ZjazZzc1VhYl9YSVJSQmdJWXRmTlIyRkxSaWZGYVl1U1h5ajktNXVvaGlCbEpWaXVLb2VvTHBLSzRKT0dvLXBxOGRWYnNLR0ZB?oc=5",
+      "source": "观点网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-18T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "观点网"
       ],
       "source_count": 1
     },
