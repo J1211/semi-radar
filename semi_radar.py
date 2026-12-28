@@ -176,18 +176,229 @@ for c in all_items:
 cn_pct_win = round(sum(1 for x in filtered if x["region"] == "CN") / max(len(filtered), 1) * 100.0, 1)
 
 # ==============================================================================
-# 3. 顶部标题与 4 盏硬警报灯
+# 2.5 12 分子赛道完整行业背景字典 (渐进式展示，零侵入免重抓)
 # ==============================================================================
-st.title("🔬 SEMI-RADAR v1.0 | 半导体设备全链条情报作战台")
-st.caption(f"更新于：{to_bjt_str(intel['updated_at'])} (BJT) | 历史总簇：{intel['meta']['total_clusters']} | 当前窗口过滤后：{len(filtered)} 条 (CN 占比 {cn_pct_win:.0f}%) | AI摘要：{intel['meta'].get('ai_status','OFF')}")
+SECTOR_META = {
+    "LITH": {
+        "cn_in":  "芯源微(涂胶显影,已并入华创生态)",
+        "cn_out": "爱晟纳/宇量昇/SMEE(未上市)、新凯来",
+        "ext":    "ASML(荷·唯一EUV/主力DUV)、TEL(日·Track)、Nikon/Canon",
+        "pain":   "光刻机决定先进制程上限与整条产线木桶；28nm→14nm核心在套刻(2.4→1.1nm)、双工件台与高NA物镜。",
+        "impact": "决定扩产能否组线；注意：国产DUV放量20→50台反而是触发欧美讨论放开成熟EUV的逆向开关。",
+        "watch":  "爱晟纳5→20→50台进度 / 套刻精度 / ASML对华出货与表态"
+    },
+    "ETCH": {
+        "cn_in":  "北方华创(002371·硅/金属刻蚀)、中微公司(688012·介质刻蚀)、盛美上海(688082·清洗/电镀)",
+        "cn_out": "屹唐(去胶偏CMP域)",
+        "ext":    "LAM泛林(美)、TEL东京电子(日)、AMAT",
+        "pain":   "3D NAND超高深宽比(HARC 60:1~90:1)与DUV四重曝光成倍消耗刻蚀与清洗机台。",
+        "impact": "159558最核心利润引擎，直接受益国内扩产与非光刻工序全面替代。",
+        "watch":  "Q4单季营收是否摆脱Q3放缓 / 新签订单与合同负债 / 验证周期(现~6月)"
+    },
+    "DEP": {
+        "cn_in":  "拓荆科技(688072·PECVD/ALD/混合键合)、中微(LPCVD/ALD)、北方华创(PVD/外延)",
+        "cn_out": "无锡尚积(拓荆拟收购PVD)、诺合键维(华创全资混合键合)",
+        "ext":    "AMAT应用材料(美)、ASM国际(荷)",
+        "pain":   "缺EUV逼迫转向3D堆叠/Chiplet/HBM3，晶圆级混合键合(W2W精度<100nm)与ALD成倍放量。",
+        "impact": "159558高弹性核心权重；需警惕拓荆2027年7.29亿股权激励费用摊销。",
+        "watch":  "混合键合重复订单 / 扣非净利与毛利率(剔除持股公允价值波动)"
+    },
+    "MET": {
+        "cn_in":  "中科飞测(688361)、精测电子(300567)、长川科技(300604·测试)、华峰测控(688200)",
+        "cn_out": "睿励仪器(未上市)",
+        "ext":    "KLA科磊(美·明场霸主)、爱德万(日·测试)、泰瑞达(美)",
+        "pain":   "前道量检测曾是最弱环节(明场缺陷检测难度仅次光刻)；单步99.5%良率走1000步整颗不到1%。",
+        "impact": "测试机(长川/华峰)已进入盈利爆发；前道量检测(飞测)高研发高PS，容错率较低。",
+        "watch":  "明场样机产线验证进度 / 长川高端SoC与存储测试机现金流"
+    },
+    "CMP": {
+        "cn_in":  "华海清科(688120·CMP/减薄)、京仪装备(688652·温控/废气)、北方华创(炉管)",
+        "cn_out": "屹唐股份(干法去胶/退火)、凯世通(离子注入)",
+        "ext":    "AMAT(美)、Ebara荏原(日)、Disco迪思科(日·减薄)",
+        "pain":   "多重曝光与3D混合键合要求极高晶圆平坦化精度与超精密减薄。",
+        "impact": "稳健现金流与高维保黏性环节，华海清科正叠加AI智能参数与远程诊断。",
+        "watch":  "CMP机台先进制程重复订单 / 离子注入国产化率 / 京仪扩产节奏"
+    },
+    "MFC": {
+        "cn_in":  "北方华创(旗下七星流量·MFC龙头)",
+        "cn_out": "高凯技术(科创板·压电MFC)、华丞电子、邦瓷电子(压电陶瓷)、新莱应材(300260·阀门)",
+        "ext":    "HORIBA堀场(日·交期拉至100周)、Fujikin富士金(日)、Ulvac爱发科(日)",
+        "pain":   "【2027交付咽喉】精准控制刻蚀/薄膜特种气体流量，此前国产化率<5%，日系产能锁至2028。",
+        "impact": "池外企业为主，但直接卡住北方华创850亿订单的营收确收速度！",
+        "watch":  "HORIBA 100周交期是否松动 / 高凯与邦瓷通线批量导入整机厂"
+    },
+    "RF_ESC": {
+        "cn_in":  "珂玛科技(301611·ESC陶瓷)、富创精密(12寸ESC验证)",
+        "cn_out": "英杰电气(300820·射频电源RF)、先锋精科(688605·金属件)",
+        "ext":    "MKS(美)、AE Advanced Energy(美)、NTK/京瓷(日)",
+        "pain":   "【2027交付咽喉】射频电源点燃刻蚀等离子体，ESC靠静电吸附晶圆控温，S.6088点名限制RF。",
+        "impact": "打通后直接释放整机龙头交付弹性并提升存量机台自主维保能力。",
+        "watch":  "英杰射频电源批量放量 / 富创与珂玛ESC在刻蚀/薄膜产线良率"
+    },
+    "OPT": {
+        "cn_in":  "富创精密(688409·精密腔体/管路)、江丰电子(溅射靶材+零部件)",
+        "cn_out": "茂莱光学、福晶科技(光学晶体)",
+        "ext":    "蔡司Zeiss(德·顶级物镜)、特种钢与超精密机加日企",
+        "pain":   "光刻机物镜氟化钙(CaF2)镜片与真空腔体精度直接决定Duv产能上限(爱晟纳最后15%卡点)。",
+        "impact": "决定国产浸没式DUV能否从20台扩到50–80台/年。",
+        "watch":  "氟化钙光学件与高精度传感器替代报道 / 富创净利与毛利增速"
+    },
+    "MAT": {
+        "cn_in":  "沪硅产业(大硅片)、安集科技(抛光液)、鼎龙股份(抛光垫)、南大光电/彤程(光刻胶)、江丰电子(靶材)",
+        "cn_out": "西安奕材(12寸硅片·157亿扩产)",
+        "ext":    "信越Shin-Etsu(日)、SUMCO(日)、JSR/东京应化(日)",
+        "pain":   "晶圆厂满产消耗品（剃须刀片模式），高端ArF光刻胶与12寸大硅片仍高度依赖日本。",
+        "impact": "占159558约23%权重，与设备Capex互补，抗单季设备交付波动能力更强。",
+        "watch":  "日本胶/硅片出口政策与涨价 / 本土12寸硅片扩产与ArF放量"
+    },
+    "FAB": {
+        "cn_in":  "核心甲方(非池内)：中芯国际(SMIC)、华虹、长江存储、长鑫科技、腾讯/阿里Capex",
+        "cn_out": "国内封测厂(长电/通富)",
+        "ext":    "TSMC台积电(台·全球WFE基准)、SK海力士(韩)、三星电子(韩)",
+        "pain":   "设备商没有独立需求，100%依赖下游晶圆厂满产赚钱与资本开支(SMIC 97.3%/华虹102.9%)。",
+        "impact": "【全系统最强领先指标】甲方扩产稳则设备无忧；一旦甲方砍Capex则触发证伪。",
+        "watch":  "SMIC季度月产能跳变(≥45k?)与12寸占比 / 长存三期100%国产 / DRAM现货价"
+    },
+    "AI_FAB": {
+        "cn_in":  "北方华创(数字孪生/自适应控制)、华海清科(CMP智能)、中微、中科飞测(ADC)",
+        "cn_out": "国产EDA与工业大模型厂商",
+        "ext":    "NVIDIA+AMAT/KLA/Lam/Cadence(AI定义晶圆厂)、ASML(投资Mistral AI)",
+        "pain":   "设备研发试错昂贵、20年经验调参老师傅稀缺、单机意外停机每小时亏10–50万美元。",
+        "impact": "中国设备“换道超车”新赛道，压缩验证周期、用PdM远程诊断弥补外资FSE退出缺口。",
+        "watch":  "客户端闭环控制(Run-to-Run)落地 / 本土AI定义晶圆厂联盟 / 软件服务毛利"
+    },
+    "REG": {
+        "cn_in":  "中国商务部、工信部、外交部、关税税则委、行业协会",
+        "cn_out": "中国稀土反制端",
+        "ext":    "美国会(S.6088/MATCH Act)、BIS、白宫、荷兰首相/欧盟、ASML",
+        "pain":   "外资管制既倒逼国产替代，又试图卡死150天盟友对齐下的存量维保与上游零件。",
+        "impact": "【情绪放大器】注意去噪：只认S1成文法/联邦公报/商务部公告，忽略政客发帖口水！",
+        "watch":  "S.6088元旦生效后执行细则 / 150天日荷对齐(2027.5月底) / 中方对等反制清单"
+    },
+}
+
+def compute_dual_sector_stats(items_all, days_win):
+    now_dt = datetime.now(timezone.utc)
+    cur_cut = now_dt - timedelta(days=days_win)
+    prev_start = now_dt - timedelta(days=days_win + 21)  # 用前3周均值测“异动升温”
+
+    s12 = [c for c in items_all if c["tier"] in ("S1", "S2")]
+    cur_items, prev_items = [], []
+    for c in s12:
+        try:
+            dt = datetime.strptime(c["pub_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except Exception:
+            continue
+        if dt >= cur_cut:
+            cur_items.append(c)
+        elif prev_start <= dt < cur_cut:
+            prev_items.append(c)
+
+    def _lamp_from(lst):
+        if not lst:
+            return "N", 0
+        sc_sum = sum(x["score"] for x in lst)
+        if any(f in ("EUV_UNBAN", "FALSIFY") for x in lst for f in x.get("flags", [])) or sc_sum <= -5:
+            return "R", sc_sum
+        if sc_sum >= 3:
+            return "G", sc_sum
+        return "Y", sc_sum
+
+    out = {}
+    for s in sc.SECTORS:
+        code = s["code"]
+        c_list = [x for x in cur_items if x["sector"] == code]
+        p_list = [x for x in prev_items if x["sector"] == code]
+        cn_list = [x for x in c_list if x["region"] == "CN"]
+        ext_list = [x for x in c_list if x["region"] != "CN"]
+        s1_cnt = sum(1 for x in c_list if x["tier"] == "S1")
+
+        cn_lamp, cn_sum = _lamp_from(cn_list)
+        ext_lamp, ext_sum = _lamp_from(ext_list)
+        all_lamp, all_sum = _lamp_from(c_list)
+
+        prev_rate_per_win = (len(p_list) / 21.0) * days_win
+        is_surge = (len(c_list) >= 3) and (prev_rate_per_win > 0) and (len(c_list) >= prev_rate_per_win * 2.0)
+
+        out[code] = {
+            "count": len(c_list), "s1": s1_cnt,
+            "cn": len(cn_list), "cn_lamp": cn_lamp, "cn_sum": cn_sum,
+            "ext": len(ext_list), "ext_lamp": ext_lamp, "ext_sum": ext_sum,
+            "lamp": all_lamp, "sum_score": all_sum, "is_surge": is_surge,
+            "recent5": c_list[:5],
+            "top": c_list[0]["title"] if c_list else "近期无 S1/S2 硬事件"
+        }
+    return out, cur_items
+
+dual_stats, cur_s12_all = compute_dual_sector_stats(all_items, win_days)
+
+# 挑选唯一 1 条顶部焦点 (SPOTLIGHT)
+spotlight = None
+if cur_s12_all:
+    spotlight = sorted(
+        cur_s12_all,
+        key=lambda x: (
+            2 if any(f in ("EUV_UNBAN", "FALSIFY") for f in x.get("flags", [])) else (1 if x.get("flags") else 0),
+            sc.TIER_RANK.get(x["tier"], 1),
+            x.get("source_count", 1),
+            abs(x.get("score", 0)),
+            x.get("pub_at", "")
+        ),
+        reverse=True
+    )[0]
+
+# ==============================================================================
+# 3. 顶部标题、5 盏【行动语义灯】与 1 行 SPOTLIGHT 焦点
+# ==============================================================================
+st.title("🔬 SEMI-RADAR v1.1 | 半导体设备全链条情报作战台")
+st.caption(f"更新于：{to_bjt_str(intel['updated_at'])} (BJT) | 历史总簇：{intel['meta']['total_clusters']} | 当前过滤：{len(filtered)} 条 (CN {cn_pct_win:.0f}%) | AI摘要：{intel['meta'].get('ai_status','OFF')}")
+
+def _action_hint(ak, info):
+    cnt = info["count"]
+    s1_flag_cnt = sum(1 for c in cur_s12_all if c["tier"] == "S1" and (
+        (ak == "PARTS" and "PARTS_TIGHT" in c.get("flags", [])) or
+        (ak == "DUV_EUV" and any(f in ("DUV_PROG", "EUV_UNBAN") for f in c.get("flags", []))) or
+        (ak == "REG" and c["sector"] == "REG") or
+        (ak == "FALSIFY" and "FALSIFY" in c.get("flags", [])) or
+        (ak == "AI_FAB" and (c["sector"] == "AI_FAB" or "AI_FAB" in c.get("flags", [])))
+    ))
+    if ak == "FALSIFY":
+        return "🚨 立即查原公告! 可能破逻辑" if cnt > 0 else "无砍单·核心底仓稳固"
+    if ak == "PARTS":
+        return "⏳ 盯交付节奏(1.15前防拖累)" if cnt > 0 else "无新增断供·交付平稳"
+    if ak == "DUV_EUV":
+        if info["lamp"] == "R": return "🚨 出现EUV松绑风声→审视兑现"
+        return "记账追踪(距50台/1.5nm)" if cnt > 0 else "无范式突变·安全窗"
+    if ak == "REG":
+        if s1_flag_cnt == 0 and cnt >= 4: return "媒体重复热议·无新S1法规"
+        return f"含 {s1_flag_cnt} 条S1·只认成文法" if cnt > 0 else "监管平静"
+    if ak == "AI_FAB":
+        return "✨ 追踪闭环控制/PdM进展" if cnt > 0 else "暂无新硬突破"
+    return ""
 
 a_cols = st.columns(5)
 for idx, (ak, info) in enumerate(alerts.items()):
-    col_hex = {"R": "#FF3131", "Y": "#FFD700", "G": "#00ffcc", "N": "#6b7280"}[info["lamp"]]
+    # REG 若完全无 S1 源仅媒体炒作，视觉降级为黄灯防误恐慌
+    disp_lamp = info["lamp"]
+    hint = _action_hint(ak, info)
+    if ak == "REG" and disp_lamp == "R" and "无新S1" in hint:
+        disp_lamp = "Y"
+    col_hex = {"R": "#FF3131", "Y": "#FFD700", "G": "#00ffcc", "N": "#6b7280"}[disp_lamp]
     a_cols[idx].markdown(
-        f"<div class='radar-banner' style='border-left:5px solid {col_hex}; padding:10px 12px;'>"
-        f"<div style='font-size:12px;color:#9aa0a6;'>{LAMP_EMOJI[info['lamp']]} {info['label']}</div>"
-        f"<div style='font-size:20px;font-weight:800;color:{col_hex};'>{info['count']} <span style='font-size:12px;color:#bbb;'>({win_label})</span></div>"
+        f"<div class='radar-banner' style='border-left:5px solid {col_hex}; padding:10px 12px; min-height:84px;'>"
+        f"<div style='font-size:12px;color:#9aa0a6;'>{LAMP_EMOJI[disp_lamp]} {info['label']} ({info['count']})</div>"
+        f"<div style='font-size:13px;font-weight:700;color:{col_hex};margin-top:4px;line-height:1.35;'>{hint}</div>"
+        f"</div>",
+        unsafe_allow_html=True
+    )
+
+if spotlight:
+    sp_col = "#FF3131" if any(f in ("EUV_UNBAN", "FALSIFY") for f in spotlight.get("flags", [])) else "#00ffcc"
+    st.markdown(
+        f"<div style='padding:8px 14px;border-radius:6px;background:#111923;border-left:4px solid {sp_col};margin-bottom:10px;font-size:13px;'>"
+        f"<b style='color:{sp_col};'>🎯 本期焦点 [{spotlight['tier']}][{spotlight['region']}][{spotlight['sector']}]</b> · "
+        f"<a href='{spotlight['url']}' target='_blank' style='color:#f3f4f6;text-decoration:none;'>{spotlight['title']}</a> "
+        f"<span style='color:#9aa0a6;'>({to_bjt_str(spotlight['pub_at'])} · {spotlight['source']})</span>"
         f"</div>",
         unsafe_allow_html=True
     )
@@ -203,9 +414,10 @@ tabs = st.tabs([
 ])
 
 # ------------------------------------------------------------------------------
-# TAB 1: 12 宫格分子行业热力矩阵 + 趋势图
+# TAB 1: 升级版 12 宫格 (双灯 + 升温标 + 浓缩标的 + 可展开行业百科抽屉)
 # ------------------------------------------------------------------------------
 with tabs[0]:
+    st.caption("阅读法：左上灯=总体极性；右侧双点=`CN`本土 / `外`日荷美韩台；出现 `⚡升温` 表示事件密度较前3周翻倍。点各域下方抽屉熟悉【龙头池内/外 · 物理痛点 · 近5条硬新闻】。")
     domain_titles = {
         "A": "域 A · 前道核心整机 (159558 权重核心 ~65%)",
         "B": "域 B · 上游卡脖子零部件 (决定 2027 交付天花板)",
@@ -217,19 +429,42 @@ with tabs[0]:
         ds = [s for s in sc.SECTORS if s["domain"] == dk]
         cols = st.columns(len(ds))
         for i, s in enumerate(ds):
-            st_obj = sector_stats[s["code"]]
+            st_obj = dual_stats[s["code"]]
+            meta = SECTOR_META[s["code"]]
             lamp = st_obj["lamp"]
-            top_short = st_obj["top"][:52] + ("…" if len(st_obj["top"]) > 52 else "")
+            surge_tag = " <span style='color:#FFD700;'>⚡升温</span>" if st_obj["is_surge"] else ""
+            # 极简 1 行标的提示（优先摘取池内简称）
+            lead_line = meta["cn_in"].split("、")[0][:18]
+            top_short = st_obj["top"][:46] + ("…" if len(st_obj["top"]) > 46 else "")
             cols[i].markdown(
-                f"<div class='tile tile-{lamp}'>"
-                f"<div class='tile-head'><span>{LAMP_EMOJI[lamp]} {s['code']} · {s['name']}</span><span>{st_obj['count']}条</span></div>"
-                f"<div class='tile-sub'>{POOL_TAG[s['pool']]} | CN:{st_obj['cn']} · 外:{st_obj['ext']} | 净分:{st_obj['sum_score']:+.0f}</div>"
+                f"<div class='tile tile-{lamp}' style='min-height:132px;'>"
+                f"<div class='tile-head'><span>{LAMP_EMOJI[lamp]} {s['code']}·{s['name']}{surge_tag}</span></div>"
+                f"<div class='tile-sub'>CN{LAMP_EMOJI[st_obj['cn_lamp']]}{st_obj['cn']} · 外{LAMP_EMOJI[st_obj['ext_lamp']]}{st_obj['ext']} | S1:{st_obj['s1']} | 净{st_obj['sum_score']:+.0f}</div>"
+                f"<div style='font-size:11px;color:#7dd3fc;margin-bottom:5px;'>🎯 {lead_line}</div>"
                 f"<div class='tile-news'>{top_short}</div>"
                 f"</div>",
                 unsafe_allow_html=True
             )
 
-    st.markdown("---")
+        with st.expander(f"📖 展开查看【域 {dk}】重点追踪对象、行业背景与近期硬新闻", expanded=False):
+            for s in ds:
+                meta = SECTOR_META[s["code"]]
+                st_obj = dual_stats[s["code"]]
+                st.markdown(f"**{LAMP_EMOJI[st_obj['lamp']]} `{s['code']}` {s['name']}**（{POOL_TAG[s['pool']]}）")
+                st.markdown(
+                    f"- **✅ 池内 (`159558`)**：{meta['cn_in']}  \n"
+                    f"- **⬜ 池外关键**：{meta['cn_out']}  \n"
+                    f"- **🌍 海外对标**：{meta['ext']}  \n"
+                    f"- **🔧 行业痛点**：{meta['pain']}  \n"
+                    f"- **📐 传导与盯盘**：{meta['impact']} → **核心指标**：`{meta['watch']}`"
+                )
+                if st_obj["recent5"]:
+                    for n in st_obj["recent5"]:
+                        st.markdown(f"  - `[{n['tier']}][{n['region']}][{n['score']:+d}]` [{n['title']}]({n['url']}) *({to_bjt_str(n['pub_at'])[:5]} · {n['source']})*")
+                else:
+                    st.caption("  *(当前时间窗内无 S1/S2 硬新闻)*")
+                st.markdown("---")
+
     st.markdown("##### 📈 近 14 天四大域 S1/S2 情报密度走势")
     end_day = (datetime.now(timezone.utc) + timedelta(hours=8)).date()
     days_axis = [end_day - timedelta(days=i) for i in range(13, -1, -1)]
@@ -260,7 +495,6 @@ with tabs[0]:
         legend=dict(orientation="h", y=1.12, x=0), margin=dict(l=10, r=10, t=30, b=10)
     )
     st.plotly_chart(fig_h, use_container_width=True)
-
 # ------------------------------------------------------------------------------
 # TAB 2: 去重高信噪比情报流
 # ------------------------------------------------------------------------------
