@@ -1,7 +1,6 @@
 import os
 import re
 import json
-import time
 import calendar
 import hashlib
 import argparse
@@ -28,18 +27,18 @@ HEADERS = {
 }
 
 SECTORS = [
-    {"code": "LITH",   "domain": "A", "name": "光刻与涂胶显影",   "pool": "MIX", "desc": "浸没式DUV/EUV/ArFi Track/光源物镜"},
-    {"code": "ETCH",   "domain": "A", "name": "刻蚀与清洗",       "pool": "IN",  "desc": "ICP/CCP/HARC超高深宽比/单片清洗/电镀"},
-    {"code": "DEP",    "domain": "A", "name": "薄膜沉积与键合",   "pool": "IN",  "desc": "PECVD/ALD/LPCVD/PVD/外延/混合键合"},
-    {"code": "MET",    "domain": "A", "name": "量检测与测试",     "pool": "IN",  "desc": "明场缺陷检测/套刻/电子束/SoC与存储测试机"},
-    {"code": "CMP",    "domain": "A", "name": "CMP抛光与热处理",  "pool": "IN",  "desc": "CMP/减薄/去胶/炉管/氧化扩散/离子注入"},
-    {"code": "MFC",    "domain": "B", "name": "流体气体与真空",   "pool": "OUT", "desc": "MFC质量流量计/超高洁净阀/分子泵/压电陶瓷"},
-    {"code": "RF_ESC", "domain": "B", "name": "射频电源与吸盘",   "pool": "MIX", "desc": "RF射频电源/匹配器/ESC静电吸盘/陶瓷加热器"},
-    {"code": "OPT",    "domain": "B", "name": "精密腔体与光学",   "pool": "MIX", "desc": "氟化钙光学件/硅环石英/特种钢/精密腔体"},
-    {"code": "MAT",    "domain": "C", "name": "硅片光刻胶与特气", "pool": "IN",  "desc": "12寸硅片/ArF光刻胶/CMP液垫/特气/靶材"},
-    {"code": "FAB",    "domain": "D", "name": "甲方扩产与存储价", "pool": "LEAD","desc": "SMIC/华虹/长存/长鑫/DRAM-NAND/TSMC WFE"},
-    {"code": "AI_FAB", "domain": "D", "name": "AI赋能设备新赛道", "pool": "LEAD","desc": "数字孪生/Run-to-Run闭环/PdM/AI定义晶圆厂"},
-    {"code": "REG",    "domain": "D", "name": "出口管制与反制",   "pool": "GATE","desc": "S.6088/MATCH/BIS/日荷150天对齐/关税与反制"},
+    {"code": "LITH",   "domain": "A", "name": "光刻与涂胶显影",   "pool": "MIX",  "desc": "浸没式DUV/EUV/ArFi Track/光源物镜"},
+    {"code": "ETCH",   "domain": "A", "name": "刻蚀与清洗",       "pool": "IN",   "desc": "ICP/CCP/HARC超高深宽比/单片清洗/电镀"},
+    {"code": "DEP",    "domain": "A", "name": "薄膜沉积与键合",   "pool": "IN",   "desc": "PECVD/ALD/LPCVD/PVD/外延/混合键合"},
+    {"code": "MET",    "domain": "A", "name": "量检测与测试",     "pool": "IN",   "desc": "明场缺陷检测/套刻/电子束/SoC与存储测试机"},
+    {"code": "CMP",    "domain": "A", "name": "CMP抛光与热处理",  "pool": "IN",   "desc": "CMP/减薄/去胶/炉管/氧化扩散/离子注入"},
+    {"code": "MFC",    "domain": "B", "name": "流体气体与真空",   "pool": "OUT",  "desc": "MFC质量流量计/超高洁净阀/分子泵/压电陶瓷"},
+    {"code": "RF_ESC", "domain": "B", "name": "射频电源与吸盘",   "pool": "MIX",  "desc": "RF射频电源/匹配器/ESC静电吸盘/陶瓷加热器"},
+    {"code": "OPT",    "domain": "B", "name": "精密腔体与光学",   "pool": "MIX",  "desc": "氟化钙光学件/硅环石英/特种钢/精密腔体"},
+    {"code": "MAT",    "domain": "C", "name": "硅片光刻胶与特气", "pool": "IN",   "desc": "12寸硅片/ArF光刻胶/CMP液垫/特气/靶材"},
+    {"code": "FAB",    "domain": "D", "name": "甲方扩产与存储价", "pool": "LEAD", "desc": "SMIC/华虹/长存/长鑫/DRAM-NAND/TSMC WFE"},
+    {"code": "AI_FAB", "domain": "D", "name": "AI赋能设备新赛道", "pool": "LEAD", "desc": "数字孪生/Run-to-Run闭环/PdM/AI定义晶圆厂"},
+    {"code": "REG",    "domain": "D", "name": "出口管制与反制",   "pool": "GATE", "desc": "S.6088/MATCH/BIS/日荷150天对齐/关税与反制"},
 ]
 SECTOR_CODES = [s["code"] for s in SECTORS]
 
@@ -67,7 +66,7 @@ CNINFO_WATCHLIST = [
     ("300666", "江丰电子", "MAT",    "IN"),
 ]
 
-# 公告标题保留/剔除词 (只留硬核经营事件)
+# 公告标题保留/剔除词 (只留硬核经营事件，严滤法务配套与名单附件)
 ANN_KEEP_WORDS = [
     "扩产", "投资", "收购", "并购", "合同", "订单", "中标", "业绩", "预告", "快报",
     "年报", "季报", "半年报", "验证", "量产", "发布", "定增", "募投", "激励", "回购",
@@ -76,7 +75,6 @@ ANN_KEEP_WORDS = [
 ANN_DROP_WORDS = [
     "法律意见", "核查意见", "章程", "独立董事", "监事会", "股东大会", "质押", "担保",
     "理财", "现金管理", "专项报告", "持续督导", "提示性", "更正", "延期回复", "辞职", "补选",
-    # v1.1 新增：过滤股权激励与并购重组配套法务/名单附件
     "自查报告", "对象名单", "持股情况", "前十大股东", "说明", "审核规则", "监管指引",
     "合规性", "不存在", "承诺函", "备查文件", "委托书", "摊薄即期回报", "评估报告",
     "自律监管", "持续监管办法", "内幕信息知情人", "管理办法", "实施考核", "草案摘要"
@@ -110,7 +108,7 @@ GNEWS_QUERIES = [
     # ---- 🇺🇸 US 法定闸门 / 巨头WFE / AI晶圆厂 (严屏蔽云债八卦) ----
     ("US", "en", "REG",    '("MATCH Act" OR "S.6088" OR "Export Controls Modernization" OR "AI OVERWATCH" OR "BIS") semiconductor when:14d'),
     ("US", "en", "FAB",    '("Applied Materials" OR "Lam Research" OR KLA OR SEMI) (WFE OR China OR earnings OR guidance OR forecast OR "export control") when:21d'),
-    ("US", "en", "AI_FAB", '("(AI-defined fab" OR "Semiverse" OR "Fabtex" OR "Mistral" ASML OR "predictive maintenance" fab OR "run-to-run" semiconductor) when:30d'),
+    ("US", "en", "AI_FAB", '("AI-defined fab" OR "Semiverse" OR "Fabtex" OR "Mistral" ASML OR "predictive maintenance" fab OR "run-to-run" semiconductor) when:30d'),
 
     # ---- 🇰🇷🇹🇼 KT 韩台存储与代工周期锚 ----
     ("KT", "en", "FAB",    '("TSMC" OR "SK Hynix" OR "Samsung" memory) (Capex OR WFE OR HBM OR DRAM OR NAND price OR "lead time") when:21d'),
@@ -129,7 +127,7 @@ NOISE_PATTERNS = [
 ]
 NOISE_RE = re.compile("|".join(NOISE_PATTERNS), re.IGNORECASE)
 
-# 信源分级 (S1 一手硬源 > S2 权威财经 > S3 线索源)
+# 信源分级 (S1 一手官方/公告 > S2 权威财经媒体 > S3 线索源)
 S1_SOURCES = [
     "巨潮资讯", "federal register", "congress.gov", "gov.cn", "商务部", "工信部", "统计局",
     "国务院", "semi.org", "asml", "applied materials", "lam research", "kla corporation",
@@ -138,13 +136,14 @@ S1_SOURCES = [
 S2_SOURCES = [
     "reuters", "bloomberg", "financial times", "wall street journal", "wsj", "nikkei",
     "the information", "trendforce", "digitimes", "ee times", "semiconductor engineering",
-    "tom's hardware", "cnbc", "barron's", "财联社", "界面", "证券时报", "第一财经",
-    "上海证券报", "中国证券报", "21世纪经济报道", "每日经济新闻", "科创板日报",
-    "新华社", "澎湃", "央视", "集微网", "爱集微", "半导体行业观察", "电子发烧友", "与非网",
-    "东方财富", "新浪财经", "同花顺", "格隆汇", "dw.com", "deutsche welle"
+    "tom's hardware", "cnbc", "barron's", "dw.com", "deutsche welle",
+    "财联社", "界面", "证券时报", "第一财经", "上海证券报", "中国证券报",
+    "21世纪经济报道", "每日经济新闻", "科创板日报", "新华社", "澎湃", "央视",
+    "集微网", "爱集微", "半导体行业观察", "电子发烧友", "与非网",
+    "东方财富", "新浪财经", "同花顺", "格隆汇"
 ]
 
-# 极性与分子赛道二次重判词典
+# 极性与分子赛道二次重判词典 (移除“上市”防误撞“上市公司”)
 BULL_WORDS = [
     "扩产", "投建", "投资建设", "产业化项目", "开工", "通线", "满产", "上修", "订满", "大单",
     "中标", "新高", "突破", "验证通过", "量产", "交付", "并购", "收购", "暴增", "涨价",
@@ -162,7 +161,7 @@ BEAR_WORDS = [
     "lead time", "tight supply", "unintended consequences", "slump", "downgrade", "headwind"
 ]
 
-# 细化分类规则 (解决一条新闻落到更精确的分子赛道)
+# 细化分类规则
 SECTOR_RULES = {
     "AI_FAB": ["数字孪生", "自适应控制", "预测性维护", "智能诊断", "ai定义晶圆厂", "semiverse", "fabtex", "mistral", "ai-defined fab", "run-to-run", "pdm", "智能参数"],
     "MFC":    ["mfc", "质量流量", "horiba", "堀场", "高凯", "华丞", "邦瓷", "压电陶瓷", "分子泵", "超洁净阀", "阀门", "fujikin", "ulvac", "新莱应材"],
@@ -189,8 +188,12 @@ def clean_html(s):
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
+def strip_trailing_source(title):
+    # 仅剥离形如 "标题 - DW.com" 的尾缀 (连字符前至少有一个空格，避免误伤英文连字符词或年份区间)
+    return re.sub(r"\s+[-–—]\s*[A-Za-z0-9._\u4e00-\u9fff]+(?:\.com|\.cn|\.org|\.net)?$", "", title or "").strip()
+
 def normalize_title(t):
-    t = t.lower()
+    t = strip_trailing_source(t).lower()
     t = re.sub(r"\s*[-–—|｜]\s*[^-–—|｜]{2,25}$", "", t)
     t = re.sub(r"[^\w\u4e00-\u9fff]+", "", t)
     return t
@@ -208,8 +211,9 @@ def jaccard(a, b):
 
 def classify_source_tier(source_name, url=""):
     s_name = (source_name or "").lower()
-    # 关键修复：Google News 的链接是 Base64 乱码跳转地址，严禁拿短词去匹配它的 URL
-    check_str = s_name if ("news.google.com" in (url or "").lower()) else f"{s_name} {(url or '').lower()}"
+    url_low = (url or "").lower()
+    # 关键修复：Google News 的跳转链接是 Base64 随机字符串，严禁拿它匹配 S1 短词
+    check_str = s_name if ("news.google.com" in url_low) else f"{s_name} {url_low}"
     if any(k in check_str for k in S1_SOURCES):
         return "S1"
     if any(k in check_str for k in S2_SOURCES):
@@ -219,7 +223,6 @@ def classify_source_tier(source_name, url=""):
 def refine_sector(title, default_sector):
     low = title.lower()
     best_sec, best_hits = default_sector, 0
-    # REG/AI_FAB/MFC/RF_ESC 优先命中细粒度标签
     priority_order = ["AI_FAB", "MFC", "RF_ESC", "OPT", "REG", "LITH", "DEP", "MET", "CMP", "ETCH", "MAT", "FAB"]
     for sec in priority_order:
         hits = sum(1 for kw in SECTOR_RULES[sec] if kw in low)
@@ -234,15 +237,14 @@ def score_polarity(title, sector):
     bear = sum(1 for w in BEAR_WORDS if w in low)
     raw = (bull - bear) * 3
 
-    # REG 类特别处理：针对中方“强制替代利好”与“EUV解禁/断供真风险”分开打标
     if sector == "REG":
         if any(k in low for k in ["euv解禁", "放开euv", "松绑维保", "lift ban", "ease restriction", "allow euv"]):
             raw = -8
         elif any(k in low for k in ["match", "s.6088", "export control", "出口管制"]):
             if any(k in low for k in ["pocket veto", "口袋否决", "不签", "oppose", "反对", "withdraw", "撤回", "reject", "否决"]):
-                raw = -2  # 短期情绪扰动/延后
+                raw = -2
             elif any(k in low for k in ["pass", "通过", "sign", "签署", "150天", "维保"]):
-                raw = -4 if "断供" in low else -1  # 双向博弈：既倒逼替代也卡上游零件
+                raw = -4 if "断供" in low else -1
     return max(-10, min(10, raw))
 
 def detect_flags(title):
@@ -292,13 +294,15 @@ def fetch_gnews_one(region, lang, default_sector, query):
         feed = feedparser.parse(r.content)
         for e in feed.entries[:18]:
             raw_title = clean_html(getattr(e, "title", ""))
-            raw_title = re.sub(r"\s*[-–—]\s*[A-Za-z0-9._\u4e00-\u9fff]+(?:\.com|\.cn|\.org|\.net)?$", "", raw_title).strip()
             src_name = ""
             if hasattr(e, "source") and isinstance(e.source, dict):
                 src_name = clean_html(e.source.get("title", ""))
+            # 先提取 src_name，再剥离标题尾缀 " - DW.com"
             if not src_name and " - " in raw_title:
                 raw_title, src_name = raw_title.rsplit(" - ", 1)
                 raw_title, src_name = raw_title.strip(), src_name.strip()
+            raw_title = strip_trailing_source(raw_title)
+
             if is_noise(raw_title):
                 continue
             link = getattr(e, "link", "")
@@ -452,12 +456,42 @@ def fetch_cninfo_announcements(days_back=21):
     return out, f"OK({ok_cnt}/{len(CNINFO_WATCHLIST)})"
 
 # ==============================================================================
-# 3. 聚类去重 + 合并历史 + 战略警报计算
+# 3. 聚类去重 + 规则重洗 + 战略警报计算
 # ==============================================================================
 TIER_RANK = {"S1": 3, "S2": 2, "S3": 1}
 
+def sanitize_item(x):
+    """用最新规则重洗单条历史或新条目，彻底消除旧缓存脏数据与错标等级。"""
+    item = dict(x)
+    title_x = item.get("title", "")
+    kind_x = item.get("kind", "NEWS")
+
+    if kind_x == "FILING":
+        if any(dw in title_x for dw in ANN_DROP_WORDS):
+            return None
+        body_x = re.sub(r"^\[[^\]]+\]\s*", "", title_x)
+        if not any(kw in body_x for kw in ANN_KEEP_WORDS):
+            return None
+        item["tier"] = "S1"
+        sec_x = refine_sector(body_x, item.get("sector", "ETCH"))
+        item["sector"] = sec_x
+        item["score"] = score_polarity(body_x, sec_x)
+        item["flags"] = detect_flags(body_x)
+    else:
+        title_x = strip_trailing_source(title_x)
+        if is_noise(title_x):
+            return None
+        item["title"] = title_x
+        if kind_x != "OFFICIAL":
+            item["tier"] = classify_source_tier(item.get("source", ""), item.get("url", ""))
+        sec_x = refine_sector(title_x, item.get("sector", "FAB"))
+        item["sector"] = sec_x
+        item["score"] = score_polarity(title_x, sec_x)
+        item["flags"] = detect_flags(title_x)
+
+    return item
+
 def cluster_items(items):
-    # 按时间新到旧 + 信源等级排序，优先保留 S1 一手源作为簇主标题
     items_sorted = sorted(
         items,
         key=lambda x: (TIER_RANK.get(x["tier"], 1), x["pub_at"]),
@@ -508,7 +542,6 @@ def compute_analytics(clusters, days_window=7):
     ]
     recent_s12 = [c for c in recent if c["tier"] in ("S1", "S2")]
 
-    # 12 分子赛道热力统计
     sector_stats = {}
     for s in SECTORS:
         sc = s["code"]
@@ -531,7 +564,6 @@ def compute_analytics(clusters, days_window=7):
             "avg_score": avg_score, "sum_score": sum_score, "lamp": lamp, "top": top_head
         }
 
-    # 4 盏顶层战略警报灯
     def _count_flag(flag_name):
         return sum(1 for c in recent_s12 if flag_name in c.get("flags", []))
 
@@ -659,16 +691,19 @@ def run_pipeline(use_ai=False, gemini_key=None, deepseek_key=None, save_file=Tru
             except Exception:
                 sources_status[tag] = "TIMEOUT"
 
-    # 合并旧历史并剔除超 90 天旧条目
+    # 合并旧历史与新数据，统一用最新规则重洗重算并剔除超 90 天旧条目
     cutoff_90 = datetime.now(timezone.utc) - timedelta(days=RETENTION_DAYS)
     merged = []
     for x in existing + raw_new:
         try:
             dt = datetime.strptime(x["pub_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            if dt >= cutoff_90:
-                merged.append(x)
+            if dt < cutoff_90:
+                continue
         except Exception:
             continue
+        cleaned = sanitize_item(x)
+        if cleaned is not None:
+            merged.append(cleaned)
 
     clusters = cluster_items(merged)[:MAX_CLUSTERS]
 
@@ -704,4 +739,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     env_ai = os.environ.get("ENABLE_AI_SUMMARY", "").lower() in ("1", "true", "yes")
     res = run_pipeline(use_ai=(args.use_ai or env_ai), save_file=True)
-    print(f"[SEMI-RADAR] Done: raw={res['meta']['raw_fetched']}, clusters={res['meta']['total_clusters']}, CN={res['meta']['cn_ratio_pct']}%, AI={res['meta']['ai_status']}")
+    print(f"[SEMI-RADAR v1.1] Done: raw={res['meta']['raw_fetched']}, clusters={res['meta']['total_clusters']}, CN={res['meta']['cn_ratio_pct']}%, AI={res['meta']['ai_status']}")
