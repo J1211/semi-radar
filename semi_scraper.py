@@ -292,6 +292,7 @@ def fetch_gnews_one(region, lang, default_sector, query):
         feed = feedparser.parse(r.content)
         for e in feed.entries[:18]:
             raw_title = clean_html(getattr(e, "title", ""))
+            raw_title = re.sub(r"\s*[-–—]\s*[A-Za-z0-9._\u4e00-\u9fff]+(?:\.com|\.cn|\.org|\.net)?$", "", raw_title).strip()
             src_name = ""
             if hasattr(e, "source") and isinstance(e.source, dict):
                 src_name = clean_html(e.source.get("title", ""))
