@@ -1,0 +1,40 @@
+{
+  "smic_quarterly": [
+    {"quarter": "2024Q4", "util_pct": 85.5, "cap_8eq_k": 947.6, "delta_k": 63.4, "rev_12in_pct": 75.0, "note": "底部爬坡"},
+    {"quarter": "2025Q1", "util_pct": 89.6, "cap_8eq_k": 973.3, "delta_k": 25.7, "rev_12in_pct": 76.2, "note": "逼近90%"},
+    {"quarter": "2025Q2", "util_pct": 92.5, "cap_8eq_k": 991.3, "delta_k": 18.0, "rev_12in_pct": 76.8, "note": "高景气线"},
+    {"quarter": "2025Q3", "util_pct": 95.8, "cap_8eq_k": 1022.8, "delta_k": 31.5, "rev_12in_pct": 77.2, "note": "首破百万片; 25.9首台国产浸没式进厂测试"},
+    {"quarter": "2025Q4", "util_pct": 95.7, "cap_8eq_k": 1058.8, "delta_k": 36.0, "rev_12in_pct": 77.6, "note": "持续事实满产"},
+    {"quarter": "2026Q1", "util_pct": 95.2, "cap_8eq_k": 1076.0, "delta_k": 17.2, "rev_12in_pct": 77.9, "note": "单季转固放缓"},
+    {"quarter": "2026Q2", "util_pct": 96.4, "cap_8eq_k": 1115.0, "delta_k": 39.0, "rev_12in_pct": 78.1, "note": "扩产小提速"},
+    {"quarter": "2026Q3", "util_pct": 97.3, "cap_8eq_k": 1135.0, "delta_k": 20.0, "rev_12in_pct": 78.4, "note": "近4年满产极值; 盯27Q1/Q2是否单季跳变>=45k"}
+  ],
+  "cl_to_rev": {
+    "updated": "2026-12-10",
+    "source": "招银国际 5大设备龙头口径",
+    "points": [
+      {"period": "2022", "ratio_pct": 53.0},
+      {"period": "2023", "ratio_pct": 44.0},
+      {"period": "2024", "ratio_pct": 33.0},
+      {"period": "2025", "ratio_pct": 26.0},
+      {"period": "3Q26", "ratio_pct": 22.0}
+    ],
+    "note": "5大龙头合同负债/年化收入。若2026年报继续跌破20%将压制PE上限；若止跌回升则打开估值修复。"
+  },
+  "asml_watch": {
+    "updated": "2026-12-23",
+    "cn_duvi_stock_26q1": "343台 (含270台1980i/28台2050i+)",
+    "next_year_duv_plan": "2027计划提高DUV产能30%",
+    "parts_price_hike": "2027.1起对三星/海力士备件提价10%",
+    "policy_stance": "ASML及荷兰首相公开反对MATCH Act/S.6088",
+    "trigger_rule": "当ASML对华出货显著失血 + 国产DUV迈向50台/1.5nm时，警惕放开成熟代0.33NA EUV讨论"
+  },
+  "parts_milestones": [
+    {"date": "2026-08", "item": "高凯技术 (压电MFC)", "status": "🟢 科创板上市募资15.33亿，切入7nm/5nm刻蚀前道产线"},
+    {"date": "2026-10", "item": "邦瓷电子 (MFC压电陶瓷)", "status": "🟢 景德镇200万件项目开工，直供华创/中微/新凯来/宇量昇"},
+    {"date": "2026-10", "item": "富创精密 (12寸ESC静电吸盘)", "status": "🟢 完成部分国内设备商验证实现本土化，Q3净利+293%"},
+    {"date": "2026-11", "item": "鼎源精密 (聚合物钽电容)", "status": "🟢 南通产线正式通线"},
+    {"date": "2026-12", "item": "HORIBA (日本MFC)", "status": "🔴 部分型号交期拉长至100周、产能锁至2028年"},
+    {"date": "2026-12", "item": "行业统标", "status": "🟡 《半导体设备与零部件质量管理体系》标准发布"}
+  ]
+}
