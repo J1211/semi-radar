@@ -75,7 +75,11 @@ ANN_KEEP_WORDS = [
 ]
 ANN_DROP_WORDS = [
     "法律意见", "核查意见", "章程", "独立董事", "监事会", "股东大会", "质押", "担保",
-    "理财", "现金管理", "专项报告", "持续督导", "提示性", "更正", "延期回复", "辞职", "补选"
+    "理财", "现金管理", "专项报告", "持续督导", "提示性", "更正", "延期回复", "辞职", "补选",
+    # v1.1 新增：过滤股权激励与并购重组配套法务/名单附件
+    "自查报告", "对象名单", "持股情况", "前十大股东", "说明", "审核规则", "监管指引",
+    "合规性", "不存在", "承诺函", "备查文件", "委托书", "摊薄即期回报", "评估报告",
+    "自律监管", "持续监管办法", "内幕信息知情人", "管理办法", "实施考核", "草案摘要"
 ]
 
 # Google News RSS 双轨查询表: (region, lang, default_sector, query)
@@ -128,8 +132,8 @@ NOISE_RE = re.compile("|".join(NOISE_PATTERNS), re.IGNORECASE)
 # 信源分级 (S1 一手硬源 > S2 权威财经 > S3 线索源)
 S1_SOURCES = [
     "巨潮资讯", "federal register", "congress.gov", "gov.cn", "商务部", "工信部", "统计局",
-    "国务院", "semi.org", "asml", "applied materials", "lam research", "kla", "tsmc",
-    "samsung newsroom", "sk hynix", "北方华创", "中微", "拓荆"
+    "国务院", "semi.org", "asml", "applied materials", "lam research", "kla corporation",
+    "tsmc", "samsung newsroom", "sk hynix"
 ]
 S2_SOURCES = [
     "reuters", "bloomberg", "financial times", "wall street journal", "wsj", "nikkei",
@@ -137,17 +141,18 @@ S2_SOURCES = [
     "tom's hardware", "cnbc", "barron's", "财联社", "界面", "证券时报", "第一财经",
     "上海证券报", "中国证券报", "21世纪经济报道", "每日经济新闻", "科创板日报",
     "新华社", "澎湃", "央视", "集微网", "爱集微", "半导体行业观察", "电子发烧友", "与非网",
-    "东方财富", "新浪财经", "同花顺", "格隆汇"
+    "东方财富", "新浪财经", "同花顺", "格隆汇", "dw.com", "deutsche welle"
 ]
 
 # 极性与分子赛道二次重判词典
 BULL_WORDS = [
-    "扩产", "投建", "开工", "通线", "满产", "上修", "订满", "大单", "中标", "新高",
-    "突破", "验证通过", "量产", "交付", "并购", "收购", "暴增", "涨价", "紧缺", "提价",
-    "扭亏", "翻倍", "上市", "募资", "自主", "国产化", "重复订单", "适配", "售罄", "增持",
-    "回购", "100%国产", "缩短", "提升", "AI-defined", "expansion", "record", "sold out",
-    "price hike", "shortage", "breakthrough", "qualification", "raise guidance", "beat",
-    "capacity increase", "boost capacity", "oppose match", "withdraw", "pocket veto"
+    "扩产", "投建", "投资建设", "产业化项目", "开工", "通线", "满产", "上修", "订满", "大单",
+    "中标", "新高", "突破", "验证通过", "量产", "交付", "并购", "收购", "暴增", "涨价",
+    "紧缺", "提价", "扭亏", "翻倍", "科创板上市", "正式上市", "登陆科创板", "募资", "自主",
+    "国产化", "重复订单", "适配", "售罄", "增持", "回购", "100%国产", "缩短", "提升",
+    "AI-defined", "expansion", "record", "sold out", "price hike", "shortage",
+    "breakthrough", "qualification", "raise guidance", "beat", "capacity increase",
+    "boost capacity", "oppose match", "withdraw", "pocket veto"
 ]
 BEAR_WORDS = [
     "断供", "卡脖子", "交期拉长", "100周", "延期", "放缓", "下滑", "下修", "砍单",
@@ -202,10 +207,12 @@ def jaccard(a, b):
     return len(a & b) / max(len(a | b), 1)
 
 def classify_source_tier(source_name, url=""):
-    s = f"{source_name} {url}".lower()
-    if any(k in s for k in S1_SOURCES):
+    s_name = (source_name or "").lower()
+    # 关键修复：Google News 的链接是 Base64 乱码跳转地址，严禁拿短词去匹配它的 URL
+    check_str = s_name if ("news.google.com" in (url or "").lower()) else f"{s_name} {(url or '').lower()}"
+    if any(k in check_str for k in S1_SOURCES):
         return "S1"
-    if any(k in s for k in S2_SOURCES):
+    if any(k in check_str for k in S2_SOURCES):
         return "S2"
     return "S3"
 
