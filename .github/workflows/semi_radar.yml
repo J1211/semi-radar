@@ -1,0 +1,40 @@
+name: SEMI-RADAR Auto Scrape
+
+on:
+  schedule:
+    # 北京时间 Mon-Fri 08:30 / 12:00 / 16:30 (对应 UTC 00:30 / 04:00 / 08:30)
+    - cron: '30 0,8 * * 1-5'
+    - cron: '0 4 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run SEMI-RADAR Scraper
+        env:
+          ENABLE_AI_SUMMARY: ${{ vars.ENABLE_AI_SUMMARY || 'false' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python semi_scraper.py
+
+      - name: Commit updated intelligence JSON
+        run: |
+          git config user.name "semi-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/semi_intel.json
+          git diff --staged --quiet || (git commit -m "chore: update semi_intel.json [skip ci]" && git push)
