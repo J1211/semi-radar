@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-29T16:42:12Z",
+  "updated_at": "2026-12-30T06:58:33Z",
   "meta": {
-    "raw_fetched": 342,
-    "total_clusters": 446,
-    "cn_ratio_pct": 56.3,
+    "raw_fetched": 343,
+    "total_clusters": 477,
+    "cn_ratio_pct": 56.4,
     "ai_status": "OFF",
     "sources_status": {
-      "GN:CN-LITH": "OK(14)",
-      "GN:CN-ETCH": "OK(16)",
+      "GN:CN-LITH": "OK(16)",
+      "GN:CN-ETCH": "OK(17)",
       "GN:CN-DEP": "OK(14)",
-      "GN:CN-MET": "OK(17)",
-      "GN:CN-CMP": "OK(16)",
+      "GN:CN-MET": "OK(16)",
+      "GN:CN-CMP": "OK(15)",
       "GN:CN-MFC": "OK(12)",
       "GN:CN-RF_ESC": "OK(18)",
-      "GN:CN-OPT": "OK(17)",
-      "GN:CN-MAT": "OK(18)",
+      "GN:CN-OPT": "OK(18)",
+      "GN:CN-MAT": "OK(17)",
       "GN:CN-FAB": "OK(18)",
-      "GN:CN-AI_FAB": "OK(11)",
+      "GN:CN-AI_FAB": "OK(10)",
       "GN:CN-REG": "OK(18)",
-      "GN:JP-MFC": "OK(7)",
+      "GN:JP-MFC": "OK(8)",
       "GN:JP-MAT": "OK(18)",
       "GN:JP-LITH": "OK(18)",
       "GN:NL-LITH": "OK(17)",
@@ -38,8 +38,8 @@
       "label": "零部件交期卡点"
     },
     "DUV_EUV": {
-      "lamp": "Y",
-      "count": 3,
+      "lamp": "N",
+      "count": 0,
       "label": "DUV突破/EUV解禁"
     },
     "REG": {
@@ -60,22 +60,22 @@
   },
   "sector_stats_7d": {
     "LITH": {
-      "count": 11,
-      "cn": 9,
+      "count": 6,
+      "cn": 4,
       "ext": 2,
-      "avg_score": 0.3,
-      "sum_score": 3,
+      "avg_score": 0.0,
+      "sum_score": 0,
       "lamp": "Y",
       "top": "芯源微：将于2026年12月30日召开2026年第二次临时股东大会"
     },
     "ETCH": {
-      "count": 3,
-      "cn": 3,
+      "count": 4,
+      "cn": 4,
       "ext": 0,
       "avg_score": 0.0,
       "sum_score": 0,
       "lamp": "Y",
-      "top": "盛美上海：募投项目临港mini-line的建设取得积极进展"
+      "top": "中微公司ICP刻蚀设备Nanova出货量超2000"
     },
     "DEP": {
       "count": 3,
@@ -87,22 +87,22 @@
       "top": "拓荆科技：798.6万股限售股将于2027年1月6日起上市流通"
     },
     "MET": {
-      "count": 11,
-      "cn": 11,
+      "count": 9,
+      "cn": 9,
       "ext": 0,
       "avg_score": 0.0,
       "sum_score": 0,
       "lamp": "Y",
-      "top": "[精测电子·池内] 武汉精测电子集团股份有限公司关于全资子公司与专业投资机构共同投资的公告"
+      "top": "精测电子：全资子公司拟5000万元参与设立半导体产业投资基金"
     },
     "CMP": {
-      "count": 13,
-      "cn": 13,
+      "count": 12,
+      "cn": 12,
       "ext": 0,
       "avg_score": 0.2,
       "sum_score": 3,
       "lamp": "Y",
-      "top": "京仪装备：将于2027年1月14日召开2027年第一次临时股东会"
+      "top": "屹唐股份获评第二届首都生态文明建设先进集体"
     },
     "MFC": {
       "count": 2,
@@ -141,13 +141,13 @@
       "top": "大宗交易：西安奕材成交2703.20万元，折价20.09%（12-28）"
     },
     "FAB": {
-      "count": 4,
-      "cn": 3,
+      "count": 6,
+      "cn": 5,
       "ext": 1,
-      "avg_score": 0.8,
+      "avg_score": 0.5,
       "sum_score": 3,
       "lamp": "Y",
-      "top": "145股上市！A股IPO募资额近2400亿元，11股单签赚超10万元"
+      "top": "存储芯片卖到2027年 HBM产能为何越扩越紧"
     },
     "AI_FAB": {
       "count": 0,
@@ -162,13 +162,306 @@
       "count": 7,
       "cn": 7,
       "ext": 0,
-      "avg_score": -1.0,
-      "sum_score": -7,
+      "avg_score": -1.3,
+      "sum_score": -9,
       "lamp": "R",
       "top": "特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？"
     }
   },
   "items": [
+    {
+      "id": "cf258aba85d3",
+      "title": "中微公司ICP刻蚀设备Nanova出货量超2000",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRjVKYW5mTnVzZ1ZGNmlYMWRCYXFyeW1PQ2ltQjBEVkFnLXVjeG1nMks5d2pjOGgyZjlCNlFDekxLX0J5bW0wSkpwUXZtRmFXLWh5Tk1VRVVGaXkwVlJucVc0eGFPdw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "ETCH",
+      "pub_at": "2026-12-30T05:50:38Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富",
+        "集微网",
+        "芯智讯"
+      ],
+      "source_count": 3
+    },
+    {
+      "id": "d316470f1e2b",
+      "title": "存储芯片卖到2027年 HBM产能为何越扩越紧",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JcHNrY043ZVcxblI0NWNUSmRNclhadlh0RHZSMmRxRlR5dkltNjlHTUJFRjBqbmNKeTFHM2JhQmRsQWxZaHphcVMwVFhydlBTRlJhOVBhVDhsa0NySk55MA?oc=5",
+      "source": "同花顺财经",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-30T05:15:49Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "同花顺财经"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "ece801fd9716",
+      "title": "群益证券：下调中微公司目标价至290.0元，给予增持评级_券商研报_数据解析",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tbWpEMHFkcFpNTUtfaDNjNDFMRE9LbXN5SVJ4X19pdTlzbDNoREpPbXp5ZkIzS1Q5VHhnNU9meURhZHM5Q1h3bHBOWG9fbHV5OGRjbU1GUUtIZ2Jjd2ZNdFpn?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "ETCH",
+      "pub_at": "2026-12-30T04:36:03Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "868381638e8a",
+      "title": "Samsung, SK hynix Face Steep Target Price Cuts as Memory Market Outlook Deteriorates",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zSW5QVloyR2MtcjNVdFNxcU50elRFOUQwZm5pUzdsZEpLNVpUNzhSZlFEcjRvZ1NCelBablE2UjQwd1BSXzJMYzVsNlBpSzhrRTlLSFJCRW1SSXFicVFJNWh6TjlINWFHUWJGZW9XM25FZm8w?oc=5",
+      "source": "Businesskorea",
+      "tier": "S3",
+      "region": "KT",
+      "sector": "FAB",
+      "pub_at": "2026-12-30T03:52:04Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Businesskorea"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "d2eb3456246e",
+      "title": "彭博盘点2026亚洲IPO：联讯仪器成最大赢家，长鑫科技首日涨466%",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eUs2TEc2UFlHRHg2b3R1eE9vSlVuN2pIaFY5VzJyUTRfWXE1LVM4NlJibEJPSjZOa0MzdU5VclJGU3RsemZvb1Y1NzYxc3JtVVE?oc=5",
+      "source": "凤凰网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-30T03:05:51Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "凤凰网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "f07f69b02ac6",
+      "title": "西安奕材硅片满产在手订单充足；宁波华翔PEEK机器人轻量化材料量产丨互动易掘金",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnpFNWtXVmxucUpEZzBnNU81bDRtcmU0TmhyRHVuMkExOE9UWTZ2TXhfY2FtNnNUSWRkTmtxVjcxdWNmT0IxT0lSeWM0Q2ZUd1Nma1hUZVVoZjE1R0FWYXpVX1AtaXhmSkZsU3ZnNWZSTm9IcUtQWnpNOVE5TGJEMkliQzhLZ0ZMeVRxbw?oc=5",
+      "source": "21财经",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "MAT",
+      "pub_at": "2026-12-30T01:20:00Z",
+      "score": 6,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "21财经"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "69f72fb8d7ae",
+      "title": "中国长鑫存储为腾讯供应价值200亿元人民币的DRAM",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWM4STlIR01xM1JvdjB0TEJNM0M1UXlBNXNsMEFTWlgwYUpsc3JaNkVEeUNFQlVDSmpna0lqNkYwdnp2V0E3a2xSdnlkdWtUZGluSE5wSG1DYWxlVnhRNGg4ZlJlQUs3eGxxVl95ZnJIQzB1THJNU3RjV00wODhESWd5a0p0TXl0QTVPT2pSNktjelltNjJ0czVpLXotYkEx?oc=5",
+      "source": "朝鮮日報中文版",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-30T00:41:23Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "朝鮮日報中文版"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "77443f43a206",
+      "title": "英杰电气12月29日回应半导体话题：射频电源参考寿命约5年，将依托设备端合作渠道跟进后市场",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BdnYyR3FVTGp4aWRhWFVfWXd2eXV4R216R0JRZzVLWjEwd2IySEJHM0E1ejlKclR2SUFnRG1rRF9yQnBKT19yczdYMjZReldkM0xqMlhFMTZHSVJYaVZHamtR?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "RF_ESC",
+      "pub_at": "2026-12-29T23:04:28Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "547274836a33",
+      "title": "英杰电气12月29日回应半导体设备话题：聚焦射频电源技术攻关与产能建设，订单已披露_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTTGZkQUc3aHdfMkxkMC1JLUUwTGFZdHFlVjJDQW1CSWxXeDlkYmR0ODZuNThsVFVocTF1WmY2OGg3cUJzT3o3OVgteEYteHR4YkxGMEZmQnZTbkhHME9fUVRn?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "RF_ESC",
+      "pub_at": "2026-12-29T23:04:27Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "ea6898bfe427",
+      "title": "西安奕材12月29日回应大尺寸硅片话题：出货量突破110万片/月，第二工厂年底达产_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41RFY4QnRBdFdkUndSRHlrQkFzZEs3RmItWHdJeTBoRnBaTXNWOGpwQlNISkIxMUhpRTNRQS1CMzFBTHdDQ3lIWEpROWo2RmJSQWlMNVF2QkF2WFA0c0JQVktB?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "MAT",
+      "pub_at": "2026-12-29T23:03:59Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "012e6ff6fa63",
+      "title": "145股上市！A股IPO募资额近2400亿元，11股单签赚超10万元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubldsNE9STlhnMnZRYUlneHo4OFdJNWJycjg4Zy1oMENScVdnNGlPRVl3bi1VbWpqYVFITGhGUG9wMTVsVzgzdml5TDlZMEw5WlJONWVqUV84WXY2TkI1S1hR?oc=5",
+      "source": "同花顺财经",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-29T21:54:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "同花顺财经",
+        "京报网"
+      ],
+      "source_count": 2
+    },
+    {
+      "id": "67b98f4ca4fa",
+      "title": "精测电子：全资子公司拟5000万元参与设立半导体产业投资基金",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ITkdoWTF6MXVVUENqVUZ4T2YxWlg5T2hPZ01WZVA4ejdnTmRpWDB1eUNLYzB5X0czZ0w2NDZ1YzAyeFFVVGIxLWhvemRZQks3ZDIzMHRVT3Rpdl83cmp3RU4wazJ3Zw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "MET",
+      "pub_at": "2026-12-29T20:40:56Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "c0bb6e8a20ab",
+      "title": "Lam Research (LRCX) Stock May Be Near Fair Value After Export Control Law - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWU9wMldFNklJM0hJdWdtbjhYckVXT3dlUEJ0b0Y3cFRrUEFXallBMFFVUHl3QjlScWdHRzU0Q3lnQlJreS01WnFtU18zdUt0dTRfeklrWjdwR3Nsa0xNTUVEM1dOMk1BanZ5TTZUalRBenNfVUFfU3lWdUFOOXJXeE1DU3lfVWJ2aEpieXFkaGZFWDREX2dj?oc=5",
+      "source": "Yahoo Finance",
+      "tier": "S3",
+      "region": "US",
+      "sector": "ETCH",
+      "pub_at": "2026-12-29T19:19:42Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "6276bfe8b31b",
+      "title": "头部券商领跑IPO承销榜：4家破百亿，行业“马太效应”加剧",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15LUswSkJsTEcxYzhWR2VuM1lmcVF6ZkVkUnVab1VaZXZfeTFKd1RyTF82cms1eVdpZlljc3c2dEV2Y0R1VWJCdkVoaEtaZ0NrTTUtbTlScUNQbnA1OTJTN2VR?oc=5",
+      "source": "同花顺财经",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-29T17:58:50Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "同花顺财经"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "952fbb37060a",
+      "title": "拓荆科技：798.6万股限售股将于2027年1月6日起上市流通",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSjdPLVBTQU1QN1BXV3B0SWxDZS1QSTlNR3UzdlJpOXdQd3MxZ0VOcndVWEpwcExoRmR0dVNjc3A1dzB3MDkycE9nLW1jcFJZMVpNQzdUQzV4dGxSNWJRNU4tZw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "DEP",
+      "pub_at": "2026-12-29T17:57:45Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富",
+        "证券之星",
+        "36Kr"
+      ],
+      "source_count": 3
+    },
+    {
+      "id": "576b46a5da3b",
+      "title": "五角大楼将中国存储芯片巨头移出“涉军”名单",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TNGJjeHpLaXlTTGdrbmtZc2xYZ0hRWTZrZVBpcEZmUXdNSXBIeGhVVGRpdjJGUko1R2gxT2xtamNOcjF6Y2puNERJTmE5UUNFdjBYaFNZaXpTbWgzWG52bw?oc=5",
+      "source": "ThePaper.cn",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-29T16:03:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "ThePaper.cn"
+      ],
+      "source_count": 1
+    },
     {
       "id": "a4c272cc5179",
       "title": "[富创精密·池内] 关于公司拟通过公开摘牌方式参与收购江苏镨芯电子科技有限公司部分股权的公告",
@@ -220,9 +513,10 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "www.thelec.net"
+        "www.thelec.net",
+        "THE ELEC, Korea Electronics Industry Media"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "75fff20c9a3b",
@@ -244,24 +538,6 @@
       "source_count": 2
     },
     {
-      "id": "012e6ff6fa63",
-      "title": "145股上市！A股IPO募资额近2400亿元，11股单签赚超10万元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubldsNE9STlhnMnZRYUlneHo4OFdJNWJycjg4Zy1oMENScVdnNGlPRVl3bi1VbWpqYVFITGhGUG9wMTVsVzgzdml5TDlZMEw5WlJONWVqUV84WXY2TkI1S1hR?oc=5",
-      "source": "同花顺财经",
-      "tier": "S2",
-      "region": "CN",
-      "sector": "FAB",
-      "pub_at": "2026-12-29T13:18:45Z",
-      "score": 3,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "同花顺财经"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "66d9202252f6",
       "title": "Applied Materials Is Having Its Worst Quarter Since 2001 - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRRUHY2OTloSmRFblRlTTh0Ymg3SnIxSmhTbFhFdWdHYk15OGtXdUVFcHJnM2ZnRFZnOUhOV25KMXRhVV9oUE5Fck5iUzJ4UVdkNUpLOS1tc2prT0s5cFhKdFBkZ0tSZlRuM1AtbXIxWE5XQXFRU2xhS3pKUkd5TzBsTlViWTg1QXFHMFQwd0RiLUVFX2pwaWsyRWlRbi1hM1E?oc=5",
@@ -276,24 +552,6 @@
       "ai_summary": "",
       "sources": [
         "24/7 Wall St."
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "67b98f4ca4fa",
-      "title": "精测电子：全资子公司拟5000万元参与设立半导体产业投资基金",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ITkdoWTF6MXVVUENqVUZ4T2YxWlg5T2hPZ01WZVA4ejdnTmRpWDB1eUNLYzB5X0czZ0w2NDZ1YzAyeFFVVGIxLWhvemRZQks3ZDIzMHRVT3Rpdl83cmp3RU4wazJ3Zw?oc=5",
-      "source": "东方财富",
-      "tier": "S2",
-      "region": "CN",
-      "sector": "MET",
-      "pub_at": "2026-12-29T12:36:32Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "东方财富"
       ],
       "source_count": 1
     },
@@ -341,7 +599,7 @@
       "tier": "S2",
       "region": "CN",
       "sector": "OPT",
-      "pub_at": "2026-12-29T12:06:30Z",
+      "pub_at": "2026-12-29T12:16:58Z",
       "score": 3,
       "flags": [],
       "kind": "NEWS",
@@ -390,25 +648,6 @@
       "source_count": 1
     },
     {
-      "id": "952fbb37060a",
-      "title": "拓荆科技：798.6万股限售股将于2027年1月6日起上市流通",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYYWpmcWZkT3NCNDBWNFN4MjVHQ0JJazFmU1ZjMEtmaTFGOXlCQjBjbngtZ1hlT3JLSXdLVFFNOVdhcDNPYzlvdUpGNHMxbDRkSFpkRlV1VVppTXBPd0dfeU5UamxuQQ?oc=5",
-      "source": "东方财富",
-      "tier": "S2",
-      "region": "CN",
-      "sector": "DEP",
-      "pub_at": "2026-12-29T09:55:54Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "东方财富",
-        "36Kr"
-      ],
-      "source_count": 2
-    },
-    {
       "id": "91ff17bc7076",
       "title": "长鑫存储移出美国“1260H清单”幕后：经近两年合规博弈，知情人士称为国产存储升级留出空间",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDWG0ySng2ZkJuYXo2ekZVTUstWHRUcEh3S2Zld0Jiel91ZnJYYk0zS0dja1dmZzlKcWUySmN4RDBHeVhlUlAtUEJlOXE3MzJOamlXU3VPTkdibENBZXUzNA?oc=5",
@@ -453,6 +692,24 @@
       "region": "CN",
       "sector": "LITH",
       "pub_at": "2026-12-29T08:20:18Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "e3206c34cc2a",
+      "title": "富创精密：将于2027年1月18日召开2027年第一次临时股东会",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5seFRKZ0xVcENCUWtydkxZczhHbEdoT0xpNE92WFlGbUliSUdNNW5BNnNKQTBvSThIUl8xMEdJTkw0M1ZTR21yRlBKX1E0enBfZHp5VlZfWHVnei1ZSmxpUW5RMEFDUQ?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "OPT",
+      "pub_at": "2026-12-29T05:58:26Z",
       "score": 0,
       "flags": [],
       "kind": "NEWS",
@@ -517,20 +774,38 @@
       "source_count": 1
     },
     {
-      "id": "5f9ed107f46e",
-      "title": "京仪装备：将于2027年1月14日召开2027年第一次临时股东会",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oZVB0Q3lfS191MzJyc2tudU5UazQxUDZleWlMY2RLckc0REQ2X0o4Y3lXUWY4V01DMk53NU1NdnBpa2F5NFJZQ3JGa29xaTNIM2pfNnFnbnNYV2Jha2h2cFBMMy04UQ?oc=5",
-      "source": "东方财富",
-      "tier": "S2",
+      "id": "8efa024e219d",
+      "title": "彤程新材(09607)股票股价_股价行情_讨论_资讯_财报_数据报告",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1feE42Y1g4MzVoVlNpWkJaN3JUdEdMVnR0VlRCOS1DUEhaX0tGd3I5VVUyZFo4cDF1ZW1UQlNZbGZGXzVD?oc=5",
+      "source": "雪球",
+      "tier": "S3",
       "region": "CN",
-      "sector": "CMP",
-      "pub_at": "2026-12-29T02:15:18Z",
+      "sector": "MAT",
+      "pub_at": "2026-12-29T02:42:28Z",
       "score": 0,
       "flags": [],
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "东方财富"
+        "雪球"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "391bfd26a9cc",
+      "title": "芯源微11月20日下跌4.02%，主力宝解析未来趋势",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTjR2RHZWOEJ2MzRwdnk3bnh1ODlPSUZDZW94eXZlcGVsanpzZGM3QmJfbVU1bGd1RnpfVGloWkNWZUwwR0x3U2x3aU5JZm5aWEhSeTQ4NVNLWHpZN0NXTkpqVUNoUDFnU294eDNSWlJ2Tlp2bDZoRHNicUFrTnNKVS1Zbw?oc=5",
+      "source": "www.9fzt.com",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-29T02:35:20Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "www.9fzt.com"
       ],
       "source_count": 1
     },
@@ -549,6 +824,24 @@
       "ai_summary": "",
       "sources": [
         "www.9fzt.com"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "ce1d7860954e",
+      "title": "摩科瑞拟向阿根廷进口35万桶巴西原油",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUV0JQaUdCdkd4d2NKWjRnY1VncU54QkhBWkNZYnBEMWQtX2ZPSmhjZE9YbFg4QVh3Tnk5WjllMkEyc1Y4bXZsMU1EU09tX0prc3pTdTloUHA?oc=5",
+      "source": "维度网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "MFC",
+      "pub_at": "2026-12-29T01:28:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "维度网"
       ],
       "source_count": 1
     },
@@ -603,24 +896,6 @@
       "ai_summary": "",
       "sources": [
         "中国日报网"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "ba3b7a209d4b",
-      "title": "芯源微11月25日下跌6.73%，主力宝解析未来趋势",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVFQR1duZDNnUHQtalZqN0lnMm9EV1FId1lNVkZUS3ZMSTFUY21nbGdXRUFPSVoyak5UbHZVdUJmTmR2SVJjbEpfdjQzOTdLVWYyZkREUER6cFB3M0NxY2lSRzVTSnlwYW9UdVk5LVZ0dS1MdVI0dnBSckstYVZMYld4cw?oc=5",
-      "source": "www.9fzt.com",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "LITH",
-      "pub_at": "2026-12-29T00:17:45Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "www.9fzt.com"
       ],
       "source_count": 1
     },
@@ -1276,6 +1551,24 @@
       "source_count": 1
     },
     {
+      "id": "151cd067083e",
+      "title": "ASML Holding (ENXTAM:ASML) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjB1MUlpUUZhYkduMGZibXY0Nk5ZOU5ncDVvc1FkWEh0SmJMclZuMy05WkFZNU8tR2dRVE52S0FpeVpWT1NOX3l0aDZESFJqcXB2OFpaaEY0SFNNWGhxcDFjbzVCNmI2T09lMlpHT2hJSHFCY3Z3d0NTV3luX19rdF9oMjhGeHJVX1E?oc=5",
+      "source": "Simply Wall St",
+      "tier": "S3",
+      "region": "US",
+      "sector": "LITH",
+      "pub_at": "2026-12-27T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Simply Wall St"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "0145d708aad9",
       "title": "西安奕材启动武汉、合肥双基地扩产",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81OV9fS1FhTlhScnBqSWYySk9mNldKSGJoNkF6ODBkektNSG9vcGVlZFV2LVo0NFozdXdfSVVMN0ZEQnZMWjNYeHBXU2Z4NTNPb2ctLTRTX193cEE3NTlFUEhfZUFsZw?oc=5",
@@ -1456,6 +1749,24 @@
       "source_count": 1
     },
     {
+      "id": "5dc6eaeeddb3",
+      "title": "芯源微12月25日下跌6.89%，主力宝解析未来趋势",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0hTNnNyZlhOZnNoOE1vZmJlQ0hsVWM5TjZIVkFSMm5PX0hXOUx2UWxxZy01LUM1ZFBIZE1WMnVScWpKYWdPRGRjZW11dDFJZzl4UFN2N2hETUhMSkszUnJtX09JaDdfSUZzdlhFLUd3V2EwR3RRRDhaV1hQUF9UUjc2Yw?oc=5",
+      "source": "www.9fzt.com",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-26T13:53:09Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "www.9fzt.com"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "e27cac10cbc7",
       "title": "京仪装备拟投约11.55亿元建高端半导体设备项目",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95OGtIYVJ2TDRFa29jQkpmTUtXd0xjQXR3NG9MUzlBaWVvaE9kZ3c2M3JGRVFEWWlzOVlzaHFFZlF5MFdOalFNeDl3Sk5tVW1fODRYdERVYjFMU1h2QzdzZnlhLWpzQQ?oc=5",
@@ -1579,24 +1890,6 @@
       "ai_summary": "",
       "sources": [
         "证券之星"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "69f72fb8d7ae",
-      "title": "中国长鑫存储为腾讯供应价值200亿元人民币的DRAM",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWM4STlIR01xM1JvdjB0TEJNM0M1UXlBNXNsMEFTWlgwYUpsc3JaNkVEeUNFQlVDSmpna0lqNkYwdnp2V0E3a2xSdnlkdWtUZGluSE5wSG1DYWxlVnhRNGg4ZlJlQUs3eGxxVl95ZnJIQzB1THJNU3RjV00wODhESWd5a0p0TXl0QTVPT2pSNktjelltNjJ0czVpLXotYkEx?oc=5",
-      "source": "朝鮮日報中文版",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "FAB",
-      "pub_at": "2026-12-25T22:16:26Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "朝鮮日報中文版"
       ],
       "source_count": 1
     },
@@ -1781,6 +2074,24 @@
         "财联社"
       ],
       "source_count": 2
+    },
+    {
+      "id": "82d12d01ac39",
+      "title": "China pledges countermeasures after Trump says he will sign chip export bill - Mugglehead Investment Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQam1fSnh3LXJJRDBEZU1fVTFhZWk1N1FuVVBGTHU2U1paZTRId0dQdVFCazZKNmkxN0FoV2M0aXVISk5pY3B1ZGRsVWV2LUx2SEROZEJFNGk2SGxJMUtDaDVHV0ZQc1hGVFdLS1ZmQlBqazVMMk13LW5HWlY2dW9Db2ln?oc=5",
+      "source": "Mugglehead Investment Magazine",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-25T15:26:20Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Mugglehead Investment Magazine"
+      ],
+      "source_count": 1
     },
     {
       "id": "fca19317e012",
@@ -2532,9 +2843,10 @@
       "sources": [
         "东方财富",
         "新浪财经",
-        "凤凰网"
+        "凤凰网",
+        "同花顺财经"
       ],
-      "source_count": 3
+      "source_count": 4
     },
     {
       "id": "4a5cff340b91",
@@ -2938,6 +3250,24 @@
       "source_count": 1
     },
     {
+      "id": "20c9ec4a4ee6",
+      "title": "特朗普否决芯片出口管制法案概率飙升至62% 其担忧损害对华贸易",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BcWZFbEdMckNiQ2lfRElDUjk3MnJIdzFDWjg1ZnVpejFoNEYwTU52b0JqZlpwZ04xVVYweGxBNnZXN2M5LXc3MXhtaXFraFFERWhSczQ1MVlodnBiQlAybWZOdjRUZw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-24T08:16:32Z",
+      "score": -2,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "ac0a8508d928",
       "title": "拓荆科技续聘赵曦为董秘：直接持股市值逾7000万 2025年薪酬158.79万_公司新闻",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tbEdiYmY2S2l1NzVvUTNSb0VhTlVaa1Fycml3c2xhV0c5ZUFZMTdOa1VnRWd4SldHdUtYRUg2cXlHa0pKXzRNTjNOcXlCWFk0VERXZTRuVlozMWg3bWxtRzBB?oc=5",
@@ -3190,6 +3520,24 @@
       "source_count": 1
     },
     {
+      "id": "1d05489f5118",
+      "title": "4只半导体股同日公告：获ETF继续加仓",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDdlYVJlWW1EYm9RYUJKbXdUTWZFYldnTXprX2hIN1lTMXpndWdCR3ViXzZxS1hmM0FhU1N0VWRtTnFaUXRvbzZ5V0lKczI4VEt1S2hvNHppeWNVcXBOM2NCaWRaeVZVMFI5Uk5BZElicVloRlpYby1PLWFBbVd1US13VEYtbzQ5NnBfbQ?oc=5",
+      "source": "21财经",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-24T00:38:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "21财经"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "9686a712e1f0",
       "title": "美芯片出口管制法案送交总统待签，机构：不改自主可控中长期趋势",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaENvdUgxOVVrNWl6TXNVcnozSXFqa2ViQmhXanR3dDl2czJHQmNTVVNFTTFRQzhpVmtqZkp3bGlVc040dVFJS2xFbkVYVHBOUF9aVW1TVmFsaXhYbTRFQl9IUFpQa3lUTXlfNnBlM2NBVWpGbk5RSHdmeGVGQmxhNTZUMzdqbXg5c1Z2Qg?oc=5",
@@ -3403,6 +3751,24 @@
       "ai_summary": "",
       "sources": [
         "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "a080011832d9",
+      "title": "Analysis: Semi capacity in China to grow 40% in next 5 years",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODU0OXI3N2FnSU9ZNjZIREExUE43OFZKMlA2Q0xiZU1Xb040elVQMWxQV041T1ktdThXRUJXVEZsU00zaldnZnA3Mk01SGdONHRUc003eUt1RHhudUVEdmZBX3ZWMWVYcmJjQTVLTlg4Zm84SVdLc08td2ZzRHhGdHFSR1hCUTdRbElZ?oc=5",
+      "source": "TechInsights",
+      "tier": "S3",
+      "region": "US",
+      "sector": "FAB",
+      "pub_at": "2026-12-23T17:55:12Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "TechInsights"
       ],
       "source_count": 1
     },
@@ -3717,6 +4083,25 @@
       "source_count": 1
     },
     {
+      "id": "b0d8c000b820",
+      "title": "芯源微：股东华夏基金持股比例增至7.97%",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lRkZoUlRKaTlkdTliakJOUlladEdtdTRSX0J1MkJOaV94eWVOdF82TllTT2JlTGI1R3BxUUNMbi1DMDVYU0MwR0tCX1FMSXgzckZJY0ppTy1fV3BZQ282YQ?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-23T11:49:54Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富",
+        "TradingView"
+      ],
+      "source_count": 2
+    },
+    {
       "id": "48756e14840a",
       "title": "安集科技：科创半导体ETF华夏持股比例7.97%",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RcFFKVXlPWlN4VVVqZWFfTVNvbGRzZEVmR2lzT2dTSmk3WV9DRHg4YjZaMVAwYTN5T00tcFZRcWpicGdvUm1fUmtOT2lGX000STFtSW9QcWNyc203ekI4TQ?oc=5",
@@ -3725,24 +4110,6 @@
       "region": "CN",
       "sector": "MAT",
       "pub_at": "2026-12-23T11:21:01Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "东方财富"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "b0d8c000b820",
-      "title": "芯源微：股东华夏基金持股比例增至7.97%",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lRkZoUlRKaTlkdTliakJOUlladEdtdTRSX0J1MkJOaV94eWVOdF82TllTT2JlTGI1R3BxUUNMbi1DMDVYU0MwR0tCX1FMSXgzckZJY0ppTy1fV3BZQ282YQ?oc=5",
-      "source": "东方财富",
-      "tier": "S2",
-      "region": "CN",
-      "sector": "LITH",
-      "pub_at": "2026-12-23T11:09:02Z",
       "score": 0,
       "flags": [],
       "kind": "NEWS",
@@ -4020,6 +4387,24 @@
       "ai_summary": "",
       "sources": [
         "财联社"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "0816c20f1e30",
+      "title": "阿斯麦回应美国芯片出口管制新法案：产能扩张计划不变，“替代技术或加速”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wSHowWFFrODhGRkJMR1RIV3ViaDVIN0VtVi00a1MtbDBPZDBiNmthWnBVSmRyRVlkMGxycVpiOXl2QWtYWnRYNERYRHRtX2NJa19wb2IxX3VZS2dSZ2haLQ?oc=5",
+      "source": "ThePaper.cn",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-23T06:08:24Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "ThePaper.cn"
       ],
       "source_count": 1
     },
@@ -4680,6 +5065,24 @@
       "source_count": 1
     },
     {
+      "id": "a27e5a0543d1",
+      "title": "MATCH Act: ASML and Other Chip Equipment Stocks Slide After US Vote",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43cWlYQ2JuT0VVMU8zaEtZSXNpVFNDUXZzb013US1ydGd6cm9jVjBvQXNLTEtIdk9xcEZNSjVzQnV5TExCSHVKNDFXRHczS2xQbVpRMmlSN3NQVmM3aUI4T3ZiU084Sk02?oc=5",
+      "source": "www.trendingtopics.eu",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "REG",
+      "pub_at": "2026-12-22T14:14:52Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "www.trendingtopics.eu"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "c578c86fe453",
       "title": "'We Need More Info,' Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2ZFd2xuSHN5bzB4M1dMNndKN3NLNlRDZzFiUUtuOTRkTnRuaTFoTVc3NWJ6cXdGMl8xVjE2cTg0UWlIVE9jc21SbjduM2s5MUpOMy1DRnNvYS02RW8xbG5hY240aGpCa3FQcS1oVGtpam12UnhQRGZ3R2ppUVF3MWR6Qk5iSU1FZnNVLXA3MXVmMEN1TVFVNm5EXzlYRTIyZHE5TURDQlhvdllzS2dTSWlKeFFObUlWMTktak9ucVRfLWxYUmRBakUxeUlpa0lBOW5jTXUwVnpTOG95UWswTkt6UnhXcFhuYnlUYjgzSlVfT2c?oc=5",
@@ -4788,6 +5191,24 @@
       "ai_summary": "",
       "sources": [
         "同花顺财经"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "069bc99ff437",
+      "title": "没有EUV光刻机，中国存储芯片如何用十年时间挑战美韩巨头？",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRUGpNZ2p4eXQwNzNCa0ZqQTV4VTBQNzRReVJQaVVlbEhZWXBlRUhpdHljdHBoMWUtbFBib1pfMmMzbF9nLXRaTmVVQUJ0dGdUWjlaS0ZRaVctSDRud3A5WQ?oc=5",
+      "source": "cnBeta.COM",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-22T12:16:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "cnBeta.COM"
       ],
       "source_count": 1
     },
@@ -5205,6 +5626,24 @@
       "ai_summary": "",
       "sources": [
         "Reuters"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "b00b97671009",
+      "title": "中国威胁对美国芯片出口管制采取反制措施",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOLVBCRGFYX2lWUnRpZnRmT2tVcWZFYlVQN0RwTUZfa2d0NDZvNllzY0Z3MHl5aGhoRGxhUU5wTGdJLXlrQ1QtWWdhYVRLLVZ1OTRzSFlwMjFZUVVxeEFTQndYNGF6YkhQNWdRMGFLREIzT2I1UEdKT0VPeERPOGNfTWhYbWw1aGsxUmI0U191RnBySndoeXV5QUUwYTFtVjk2UWNobVN2akVYeVp2V09NTmVLc3hRRXdQSGU1Vi11WkR1UEtKWVdxdVM3V1VLRE9aNDIzZ095LS1NeW4tdUdxQ2tZTW44YU9rNGRpZE51bmFIdVR1dnNZcjJ3QkF6RnlZc2YwQVZ6d1dRbFhmcm82dUNQNHJsZmtZYnRBZjU5R01GM0ItYkI2M1d5ZlA4VkM0R2c?oc=5",
+      "source": "华尔街日报中文网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-22T06:37:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "华尔街日报中文网"
       ],
       "source_count": 1
     },
@@ -5823,6 +6262,24 @@
       "source_count": 1
     },
     {
+      "id": "1035314e7924",
+      "title": "House passes AI chip export restrictions, sending bill to Trump’s desk - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
+      "source": "NBC News",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "REG",
+      "pub_at": "2026-12-21T08:00:00Z",
+      "score": -3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "NBC News"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "e325aba6f0ae",
       "title": "混合键合，不只是互连密度的竞赛!",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WVXlYOFpoT2hmUlNjRWZLVXNwQnRpLW9aNUlGN0dSZUloTE9xUVYyME1mcWZhamFZb29XN0ZlSVRnSU5KSzBDdzA5ZTVKTjJIQmVqSXdzM0hqSW12SGhMTw?oc=5",
@@ -6314,6 +6771,24 @@
       "source_count": 1
     },
     {
+      "id": "e3b04e1ac923",
+      "title": "中信建投：重新认识射频电源成长空间",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QQ1JXLWhsaFptLURmOVA2T0xHYkRXd2VpRGo3aGFMZzVTQ2JGUVJlcjhSNGJDUGROSEJHTmRjSmxVcEtJSkNGMVN5a19uZw?oc=5",
+      "source": "大河财立方",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "RF_ESC",
+      "pub_at": "2026-12-18T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "大河财立方"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "70999a84907f",
       "title": "英国考虑限制燃气电站收益以改革电力市场机制",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBbk01YjNaTkd4d2I1MnZfMGJMNGExdHJxNlJCZ2Y1eTl1QUNyc0hKdFA5akRoby0wUUdleGtBNXl6cFJEVExHbmdibmZfaDlRclhqbmUyQlQ?oc=5",
@@ -6346,24 +6821,6 @@
       "ai_summary": "",
       "sources": [
         "维度网"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "e3b04e1ac923",
-      "title": "中信建投：重新认识射频电源成长空间",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QQ1JXLWhsaFptLURmOVA2T0xHYkRXd2VpRGo3aGFMZzVTQ2JGUVJlcjhSNGJDUGROSEJHTmRjSmxVcEtJSkNGMVN5a19uZw?oc=5",
-      "source": "大河财立方",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "RF_ESC",
-      "pub_at": "2026-12-18T00:02:09Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "大河财立方"
       ],
       "source_count": 1
     },
@@ -6733,6 +7190,42 @@
       "source_count": 1
     },
     {
+      "id": "38ca39b2e499",
+      "title": "LG Innotek to Invest 3 Trillion Won to Expand Semiconductor Substrate Capacity - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4VmIycnU5bVFHeTlmTFJFZTdiNENfM1UwOXRrRFE2MlVVb2RPeG9xLWN3aUoxOGpGbDBMVVp3ZmEwUVByOGUtbk40bGJCbXhXRkhYZHdiTlN4OE1jMW1sRmdtTzhDSTg?oc=5",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2026-12-16T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "THE ELEC, Korea Electronics Industry Media"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "82be723f7cf0",
+      "title": "DRAM Market Shows Warning Signs as Memory Prices Face Cracks - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFh5UGdwTDBCaVk1SEx3cWJ6dnNNMV9ieXpqaVpjc09BRmYzcm52NVg4Sk45aEVzX2VGVzRZcDYxV3gtMGljVTE5VDVkbVNoOWtMemx6YWJUaWV3VTMzUjVSSVJpQVZBcDBmU1ZydmFBVDBNdy1aN2NITVRXUVp1ZE1XZHJGY1BJ?oc=5",
+      "source": "조선일보",
+      "tier": "S3",
+      "region": "KT",
+      "sector": "FAB",
+      "pub_at": "2026-12-16T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "조선일보"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "ce13dd324e77",
       "title": "Looking past the AI label to find value - Investment Executive",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFprZGIwZHhhZjNLTGppYXowSU9YaGdQbmZpN2Q3U25TcHloNGpuelJ2elVwTHFKRFU1TFpzS3NxLVIxazZiaUpTa002X0hwNTNNUml5UmhtWEZBdU5mYWRSNHloSzl3eUx2dVFyX3hXUjNxc1ZVREpoa01XUmNjMXE4RkFMd28yczh4UnI1VXI?oc=5",
@@ -7022,6 +7515,42 @@
       "source_count": 1
     },
     {
+      "id": "bc93568de13f",
+      "title": "Photoresist Chemicals Market Size, Share | Industry [2026-2034] - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0hDZEdMRTJ1OGowcWJxNVIwNTJDbURXNGN5LVdVV3ZmaEExWHV0WHlLOHI3OXJ3LWpSUXFkelZqd3hONlRvdVNGOVlKX2RTRVBMVEhzY1QyNm93cjNUNW5UUmwxV2haMXNBdDZidXoyaF9BZ1ppQTdRQmF6WGVGcQ?oc=5",
+      "source": "Fortune Business Insights",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MAT",
+      "pub_at": "2026-12-14T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Fortune Business Insights"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "86cecacc2325",
+      "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS1SQ0R5al85TXc1Mlh6RDVkRTRobVAwZ0d5c0FYTTV5QUthUHVnZEhTc2xzUkVCRENseGxiODJ4R09SbEVpU2hwcGg3N2tOeGY1UXdDeXAxd09LZ2lqTi1KRlgzVDhvMGJvVGNXMWVIZG91VmZsSU5DSXBSNTE4ajVJeXVMOGlpZGdoQ2F1cw?oc=5",
+      "source": "POLITICO.eu",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "REG",
+      "pub_at": "2026-12-14T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "POLITICO.eu"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "271448fad331",
       "title": "富创精密：12月11日融资买入9695.23万元，融资融券余额5.54亿元",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MYmFSd0Uza1B2N3lxYzU3Zmo4bkE2cW5uQTBtM251dmF5a0RWQ2wwQjhyUDdRaTRmWWV6cEd3Wk1IUnR5MllMekVuaWJvZmZJRFE?oc=5",
@@ -7061,6 +7590,24 @@
       "id": "44ea8fb82727",
       "title": "JPMorgan: Memory Prices to Peak in First Half of 2027; NAND to Plunge 23% in 2028 - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqV0o2aFl4MS1MemRfOHRaVjAxTk1ucS11dHRsOEU1Rm13UlF0RWgtdFd4YmFPa0NCTmpKdUZwNVdSZWY0cXBQWWVZZ3hBS3l5MnFKVWtrcTBIXzk0d0ZpMmNkcmY2ZEhSUVdqQ1lKa3otM0xoUlE?oc=5",
+      "source": "BigGo Finance",
+      "tier": "S3",
+      "region": "KT",
+      "sector": "FAB",
+      "pub_at": "2026-12-13T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "BigGo Finance"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "60af9d62449a",
+      "title": "Signals Emerge That Memory Chip Rally Has Peaked: NAND Falls 30% in Two Weeks, DRAM Contract Price Gains Narrow - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84Zld4VEtvYVdoc254VThqR29VVXJLY21wMVNRZmVKdFZaUkVteWFNVG9fQlIwMWhXSU5mNHpaYVdqN3FrRzB4b2NpdEQtV3QweHF3X2FnU1RxMG9lV3FHa01zOWdNc2tSUjlzd0luT1VBeEsxOWc?oc=5",
       "source": "BigGo Finance",
       "tier": "S3",
       "region": "KT",
@@ -7349,6 +7896,27 @@
       "source_count": 1
     },
     {
+      "id": "87634f7eb405",
+      "title": "Rapidus 发布Rapidus DREAM，整合仿真、数字孪生与 AI - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NM0t2VHFPMVY0QmhXcTY4ZU8tRmo0MFBTLW02S3lfVjYtR09GV2JKZWJQaTBXRTZSWjl4VlBndmZfMWVVSG9nUkZoaE9odnA4TTI0NTBR?oc=5",
+      "source": "QQ News",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "AI_FAB",
+      "pub_at": "2026-12-09T11:25:09Z",
+      "score": 0,
+      "flags": [
+        "AI_FAB"
+      ],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "QQ News",
+        "yeeyi"
+      ],
+      "source_count": 2
+    },
+    {
       "id": "5ad223fe90bd",
       "title": "Rapidus DREAM发布：联手英伟达建“数字孪生”晶圆厂",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Vk9taGh6ZmdBOUdxUjN2UFZKcUZYNmlzMUNpZ3ptMWFLMFB0Xzl6TGtMbnJxRURaQl9DU0IyTWYwcEhXN2xoR08zYVhLSFdDc1FLMEV3?oc=5",
@@ -7365,9 +7933,10 @@
       "ai_summary": "",
       "sources": [
         "腾讯新闻",
-        "EXPREVIEW"
+        "EXPREVIEW",
+        "超能网"
       ],
-      "source_count": 2
+      "source_count": 3
     },
     {
       "id": "5228b27a1aa5",
@@ -7624,26 +8193,6 @@
       "ai_summary": "",
       "sources": [
         "igor´sLAB"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "87634f7eb405",
-      "title": "Rapidus发布Rapidus DREAM，整合仿真、数字孪生与AI-yeeyi",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00MW5COW9GM2tYRFc5Y2R6dV9YUGduUjJmdVNpWERHUlplcDk2LXJBMzhFaE45MURFVHcwcm1QQWMxTWNVNFh5X1IzZnRNd19sSzRBdTRB?oc=5",
-      "source": "yeeyi",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "AI_FAB",
-      "pub_at": "2026-12-09T08:00:00Z",
-      "score": 0,
-      "flags": [
-        "AI_FAB"
-      ],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "yeeyi"
       ],
       "source_count": 1
     },
@@ -8082,6 +8631,26 @@
       "source_count": 1
     },
     {
+      "id": "1e7fbc808943",
+      "title": "[News] Chinese Chip Tool Makers’ Order Visibility Reportedly Tops 80 Weeks, but Parts Shortages Stall Deliveries",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdW15NlBKLUtxNDRodnpDQkxXRnFxclJ2TC0tLUs3cnRKLWJqbUhLcXZ1LWgtbWRtNTdva1JBcW53c21mWFpKd25QZUlXT0FmT3VqQUMwa3Y3NHNndHZyTXVuR0VsRlN1ZTBaeWN2dy1OR3RaekNQMktPalB0ZWk2SnhNSVBncHhqQ1p4czlFODZDV0ZHdG1LZjR4R2dHek5GLTdpd0hoTFVlZGhpOHd6VU9LMTFVQ0pFdVlQRjVFaWVxZmtrRzAyUWRKYzBfV0JJNFljTm5fLS0wS3pwUHA1bGhZYVFLVnc?oc=5",
+      "source": "TrendForce",
+      "tier": "S2",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2026-12-04T08:00:00Z",
+      "score": 3,
+      "flags": [
+        "PARTS_TIGHT"
+      ],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "TrendForce"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "d6e1fe2c5db8",
       "title": "Five Unreleased Canon Cameras Registered for 2027: What We Know About the \"EOS R9\" and More - Canon Rumors",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPekd4RlhCSENTQ0JCaklNOU91Vmw0REcyekFLckdVb3Z5WWU2QVdqRHp4S053cHhEMjk4UmItRlIzclFhNHI5dnhaSW1wYWNhZVVyYlFacHd2dlh5c3oxVXFPeFZ1WkRMTE5BTDc5TzU4ZTc4LWltaGI3bmlReDR2djNCU3RMQQ?oc=5",
@@ -8118,26 +8687,6 @@
       "source_count": 1
     },
     {
-      "id": "1e7fbc808943",
-      "title": "[News] Chinese Chip Tool Makers’ Order Visibility Reportedly Tops 80 Weeks, but Parts Shortages Stall Deliveries",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdW15NlBKLUtxNDRodnpDQkxXRnFxclJ2TC0tLUs3cnRKLWJqbUhLcXZ1LWgtbWRtNTdva1JBcW53c21mWFpKd25QZUlXT0FmT3VqQUMwa3Y3NHNndHZyTXVuR0VsRlN1ZTBaeWN2dy1OR3RaekNQMktPalB0ZWk2SnhNSVBncHhqQ1p4czlFODZDV0ZHdG1LZjR4R2dHek5GLTdpd0hoTFVlZGhpOHd6VU9LMTFVQ0pFdVlQRjVFaWVxZmtrRzAyUWRKYzBfV0JJNFljTm5fLS0wS3pwUHA1bGhZYVFLVnc?oc=5",
-      "source": "TrendForce",
-      "tier": "S2",
-      "region": "JP",
-      "sector": "MFC",
-      "pub_at": "2026-12-04T01:07:32Z",
-      "score": 3,
-      "flags": [
-        "PARTS_TIGHT"
-      ],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "TrendForce"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "ec61af74cd27",
       "title": "Paris Tech Creators: EU Chip Designer by 2028?",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWt2MDNqc1R2MkN2Y1B6OEhYZmNrVWIxbi1jc0lFaWlZRlh6d0N4YmVCMDRXdDAzMmRVR2lLR0xPVVItWlA2ZUdOQUZyd3JJb1liaHdzdnBmM2U3U0pIMDFDaHZuTkNmNHVyYTlxWGc0M0FYVzZNZk41MmRGTkxsU1Fzc1MyazJ3dHBYcUJzN1FNbjYxTGRQaTZVMWlvU00?oc=5",
@@ -8170,6 +8719,24 @@
       "ai_summary": "",
       "sources": [
         "Rubber News"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "2e441059c9dd",
+      "title": "Disco Targets SiC Bottleneck With 300mm Polisher and Laser Saw",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSk9SenhLdnJJWkZTN0t0ZWhYelMwZjdsbjhQVVhtRnZhSEpWR1paTTRoNXZlTWdaM1dGNWdlNWZROVBlZ1lSZUtJcjZadHlSM2ZOS1d2UjBlSDAxOWh4ZnFXa0pPbTUxbnNITUE2bXR6cG1fU2FjRGQxanFkSkM0UFZndWJVWmsycEE0bEhMQ1A0c0llLUR1cHFJS1hOUQ?oc=5",
+      "source": "futurumgroup.com",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MAT",
+      "pub_at": "2026-12-03T08:00:00Z",
+      "score": -3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "futurumgroup.com"
       ],
       "source_count": 1
     },
