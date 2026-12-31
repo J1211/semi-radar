@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-30T17:54:21Z",
+  "updated_at": "2026-12-31T07:02:04Z",
   "meta": {
-    "raw_fetched": 324,
-    "total_clusters": 504,
-    "cn_ratio_pct": 56.0,
+    "raw_fetched": 182,
+    "total_clusters": 519,
+    "cn_ratio_pct": 55.5,
     "ai_status": "OFF",
     "sources_status": {
-      "GN:CN-LITH": "OK(16)",
-      "GN:CN-ETCH": "OK(17)",
-      "GN:CN-DEP": "OK(13)",
-      "GN:CN-MET": "OK(17)",
-      "GN:CN-CMP": "OK(15)",
-      "GN:CN-MFC": "OK(14)",
-      "GN:CN-RF_ESC": "OK(18)",
-      "GN:CN-OPT": "OK(16)",
+      "GN:CN-LITH": "OK(17)",
+      "GN:CN-ETCH": "ERR(429)(0)",
+      "GN:CN-DEP": "OK(12)",
+      "GN:CN-MET": "OK(16)",
+      "GN:CN-CMP": "ERR(429)(0)",
+      "GN:CN-MFC": "ERR(429)(0)",
+      "GN:CN-RF_ESC": "ERR(429)(0)",
+      "GN:CN-OPT": "ERR(429)(0)",
       "GN:CN-MAT": "OK(17)",
       "GN:CN-FAB": "OK(18)",
-      "GN:CN-AI_FAB": "OK(9)",
+      "GN:CN-AI_FAB": "ERR(429)(0)",
       "GN:CN-REG": "OK(18)",
-      "GN:JP-MFC": "OK(8)",
-      "GN:JP-MAT": "OK(18)",
+      "GN:JP-MFC": "OK(9)",
+      "GN:JP-MAT": "ERR(429)(0)",
       "GN:JP-LITH": "OK(18)",
-      "GN:NL-LITH": "ERR(429)(0)",
-      "GN:NL-REG": "OK(17)",
+      "GN:NL-LITH": "OK(17)",
+      "GN:NL-REG": "ERR(429)(0)",
       "GN:US-REG": "OK(17)",
-      "GN:US-FAB": "OK(18)",
-      "GN:US-AI_FAB": "OK(3)",
-      "GN:KT-FAB": "OK(18)",
+      "GN:US-FAB": "ERR(429)(0)",
+      "GN:US-AI_FAB": "OK(4)",
+      "GN:KT-FAB": "ERR(429)(0)",
       "FED_REG(S1)": "OK(10)",
       "CNINFO(S1)": "OK(20/20)(9)"
     }
@@ -60,9 +60,9 @@
   },
   "sector_stats_7d": {
     "LITH": {
-      "count": 5,
+      "count": 6,
       "cn": 2,
-      "ext": 3,
+      "ext": 4,
       "avg_score": 0.0,
       "sum_score": 0,
       "lamp": "Y",
@@ -87,10 +87,10 @@
       "top": "拓荆科技：798.6万股限售股将于2027年1月6日起上市流通"
     },
     "MET": {
-      "count": 11,
-      "cn": 11,
+      "count": 8,
+      "cn": 8,
       "ext": 0,
-      "avg_score": 0.5,
+      "avg_score": 0.8,
       "sum_score": 6,
       "lamp": "G",
       "top": "[华峰测控·池内] 华峰测控关于股份回购实施结果暨股份变动的公告"
@@ -132,19 +132,19 @@
       "top": "富创精密：拟公开摘牌收购江苏镨芯12.75%股权"
     },
     "MAT": {
-      "count": 12,
-      "cn": 12,
+      "count": 11,
+      "cn": 11,
       "ext": 0,
-      "avg_score": 2.2,
+      "avg_score": 2.5,
       "sum_score": 27,
       "lamp": "G",
       "top": "大宗交易：西安奕材成交2703.20万元，折价20.09%（12-28）"
     },
     "FAB": {
-      "count": 6,
-      "cn": 5,
+      "count": 4,
+      "cn": 3,
       "ext": 1,
-      "avg_score": 0.5,
+      "avg_score": 0.8,
       "sum_score": 3,
       "lamp": "Y",
       "top": "存储芯片卖到2027年 HBM产能为何越扩越紧"
@@ -169,6 +169,78 @@
     }
   },
   "items": [
+    {
+      "id": "0c85cda9c63a",
+      "title": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGxVa0hzV195X0JkLWxQLXJSaEU1ZUZwR2k2emM2MlRLeWJ6WDVnVFh3Mzc3RHdFMFA5cGEtUklzVFFPc1RLU2hXczdtcjM2UHlYZDdJakJxck1rR2xtaU9nY1RjME9heEptMUNzOUJhLVl1RW5VV09EQmo0UmpndkpkZExQeWRFN3VqWjk4Yk4tMXVIazVUYjhvTDZYSUsycU0yd1ozbXpFamdObmc?oc=5",
+      "source": "WKZO",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-31T02:28:48Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "WKZO"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "0f9a661da858",
+      "title": "百傲化学12月30日回应半导体设备话题：芯慧联涂胶显影设备定位前道高端市场并正开展客户验证",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4eEtYM3V6QlJOVENQYnE0ajJDYl81MUIwMG9CRENMNGpmb1hyVkJvRks1NTB4X3JIQVpqaDFEQWV3STJKWmRPUVJXWHVsck9rLTEwd280ZWRjWElhQ09NT2pR?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "LITH",
+      "pub_at": "2026-12-30T23:05:28Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "94d0af12f324",
+      "title": "一文看懂：美国芯片出口管制法元旦生效后将如何影响中国和全球",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWdKZWQtZEFkay1DTUhTaG9pTEo0Q2JDYnRRbUQ5c3h6aEJRWUdZLXNCTkxDWl9TX28xdkFUQnEzdjdNQmpRWlhqRm84eEVIWVB6b1RWODhyc2NNVmlDR0ZRRlhhRjd2N2NiemtoT1VuTjhZdklBWGR2MmxYYnZNX21la0JFWFo4UHZ3UzYtemg0RGNaSXQ0WDNRMnlPdjl5NFA2d3dheV9uZGlKUnZRZFZ6SHk5ZldBZUZnWms4RHJKMklrWTRIRWQzZ9IBzgFBVV95cUxPblFXQkVOdnRzTC15ZDlCTlk2VWt5UE56Si02MHM5LUFJc3Fpc1hRRVJ1SkpRRVA2bmd5cUFfRmFjNVM2aGJmVl9IZG4tWHhVaHpwZVVaU19pdE42NkpBWWhQN1hMOC1sNmc2X3FxQk5Pam1lQWtKVVVkaldsRm5sNW9MTGdldTFiMDVhR0JaLUpGbFduX01JRjZvcGtIdkZGbFZhTEFDN2NGZE55M01FcHhnSEp1R05USHNzWmRpWS1sSmJkUmtyckhwdFNvUQ?oc=5",
+      "source": "美国之音",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-30T17:43:50Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "美国之音"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "8fa4b1091c57",
+      "title": "SK Hynix to Buy $7B ASML DUV Tools - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzZGOUxZTzBGOXBNZlNvaUlGdEdFc2tJSUprZXk0c0JWdk9tSDd5U1FWMno1UkUwcVBuOHFXRkp4NUcyeHhvZ21KWWNiSUNEZHoxUVRlWFZQMUFkRTVkdzFxOTBoRzN5X1Q0c3BhUXZpRFRpbzNnbzN0Tkt6YUZlckM4bw?oc=5",
+      "source": "Briefs Finance",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-30T16:07:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Briefs Finance"
+      ],
+      "source_count": 1
+    },
     {
       "id": "aca662e02b53",
       "title": "[华峰测控·池内] 华峰测控关于股份回购实施结果暨股份变动的公告",
@@ -206,6 +278,61 @@
       "source_count": 1
     },
     {
+      "id": "a1cf40fd0053",
+      "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+      "source": "Reuters",
+      "tier": "S2",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-30T13:00:13Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Reuters",
+        "Quantisnow"
+      ],
+      "source_count": 2
+    },
+    {
+      "id": "535845e4b27f",
+      "title": "中科飞测(688361.SH)：选举古凯男为职工代表董事_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YTFhHdWlsVkhBLTUxZHB2RVlfcWh5d1E3UUotY1RXU3kwUGhxRHl0Y2dyN2I5bUZuSFoyRDZtNFRoMFFRcVlyNHJ0WGpJWk4xbFQwdWtQZ0NmVEtaMGRLSUFB?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "MET",
+      "pub_at": "2026-12-30T12:48:41Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "4f8dfb5ba614",
+      "title": "Tokyo Electron Limited (TOELF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04UXVfNFpueUo5N2toLTRrV0xSUm5iREprTUVqNXZ6WmkxVXNXRkc0OEFkbkJjRG51bGhwQ1FuWExzRGttTmUwYUZDZHI0RzhtMExN?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-30T12:29:32Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Yahoo! Finance Canada"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "bf5dbdcffce5",
       "title": "拓荆科技11月19日上涨4.75%，主力宝解析未来趋势",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaHRXUEhYcENoM2hwYjJPcE5tbVdSSW9VX1pFVkpZMTJ0YmNDOHFxOWpIZ2ZnM2NIN0lOWW1mYUtQbHVRSHZ2QTJVZ2FJZkJ3R2paMU5BWHY4MUItN2pGTUdlaDVCSUI3ckRrTGRRUXlBR1ZsYVc1cjZNcGw0UU9YVkRFWQ?oc=5",
@@ -238,6 +365,24 @@
       "ai_summary": "",
       "sources": [
         "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "9a930c8a0a71",
+      "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+      "source": "Reuters",
+      "tier": "S2",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-30T10:32:01Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Reuters"
       ],
       "source_count": 1
     },
@@ -287,20 +432,20 @@
       "source_count": 5
     },
     {
-      "id": "a1cf40fd0053",
-      "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
-      "source": "Reuters",
-      "tier": "S2",
-      "region": "NL",
-      "sector": "LITH",
-      "pub_at": "2026-12-30T08:30:35Z",
+      "id": "e949d638fc2b",
+      "title": "闪迪：暴利见顶，腰斩后还有腰斩吗？",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TcXAzTFpmTUs1VWlnQU90dWZ4U0NGVzdnYzlJcDFpTnRHOGpTdkw2a1dVXzBJcVFDaUxUN1BtRFotVmo4enZ0azBaYjJYQQ?oc=5",
+      "source": "36Kr",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-30T08:28:00Z",
       "score": 0,
       "flags": [],
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "Reuters"
+        "36Kr"
       ],
       "source_count": 1
     },
@@ -574,9 +719,10 @@
       "ai_summary": "",
       "sources": [
         "同花顺财经",
-        "京报网"
+        "京报网",
+        "北京日报"
       ],
-      "source_count": 2
+      "source_count": 3
     },
     {
       "id": "d327e3ff42e8",
@@ -833,6 +979,24 @@
       "ai_summary": "",
       "sources": [
         "驱动之家"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "d67330f8d259",
+      "title": "ASML Has More to Lose in China Than Chipmaking Equipment Sales",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnVQMWtqSDFVYnp3UVlwNG5nNmZoeGFjbWVvWEFmU0hud2J2STJHVWFwSG5nMzRzVlZ3TDVHUmRtd0xXeTZpRm5JVGRmUmNhRXVVUVduZEcwWE1yQk9uV05OQnVJeUNnZG0tWFhwZ09Rc2ZzRXVZSlZIeHRucG5VM0toU0oxR0lHbEM3blNVbG9SN1dWLTJTa0I3ejZxbWR3b0RRXzlnd0dQUQ?oc=5",
+      "source": "Barchart.com",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-29T09:49:36Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Barchart.com"
       ],
       "source_count": 1
     },
@@ -1343,6 +1507,24 @@
       "source_count": 1
     },
     {
+      "id": "8bd2f6b3323a",
+      "title": "AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11NmhpMjBPZXZCYkJOYktZay01S3dZb28ySEhWUl9aRUhrNUFjaW9taGpGMHg3VFB3dE1WMGhKZzhSUmxhdUM3Ynl4RS0yN19wcDFhUll1QU0?oc=5",
+      "source": "Webull",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2026-12-28T14:57:28Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Webull"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "f0947a2ca1da",
       "title": "特朗普称不会签署对华芯片出口管制法案但会任其成为法律",
       "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQMlpYcWNybDFKWjE4eTkwTFRtZTFESTRBUW9pRVp5Q0lhRGt5MDQxdG1PVlhzUEhiaWpYM2tobFJFTXBzZGpHdThMY2VPU3MydDVZNmdEX0IyRVlGVUI0MS1ENFdfai1PZHFFXzZNbzA4RkdGQTZUQmlQRUhaOGlyRTlzNEc4TUJMdWNWTG1iZ0F4c0d2VV9YRDZuZGZ2QmdXMkJieE45b3JFenFIV3RqaWZZNl9iM09IdEFGRnkxWXp4T2FNTXFlSHdrU1FVdU9kbXZwVkJoQlpJc2hQLVZZR1FadlBTLVVkU0paRzFzbWdBbWczcmcySGlpcFJVbjNOeEk0Qk41ZGdvZEhBVzAwUXUtUGQ5ZUVzdlNmVDFlMjBQNXJUMVd1cDFEZ2dpd2hPdTFSRHBqNWR5X3VzMGU2cVoxWDJIbE8tRldnZjR6S3dPenU3a3BCRW1VTUxZMGhsUlJLSTJ3LUJhNS1MSEZfR1p1QU9LUDYteVNIWTdxSXJfVEdVOUxMWmNvNzQtU3E1dkIzNUZ3TQ?oc=5",
@@ -1755,6 +1937,24 @@
       "ai_summary": "",
       "sources": [
         "维度网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "270d1000cb88",
+      "title": "特朗普再改口：拒签芯片出口管制法案，但将允许其成法",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcV9HRXZSSDZHUzFuR2tkVG4tMDkxMTVENTZQbFZlVmJKcFhzQi1RMWtzT09NcmlpVmN3b2ZobU1jRDdhOTVwUG1sS2k4ekMzM2l6VDhwRW1LZHQwN1pDNWFwTTJWVjNoQ1ZDUXJjUnQ4T2dITWxYQU9lUkRaYmNaUUlNZXNIazBVMkFGVg?oc=5",
+      "source": "21财经",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-28T01:27:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "21财经"
       ],
       "source_count": 1
     },
@@ -3783,6 +3983,24 @@
       "source_count": 1
     },
     {
+      "id": "af6cbf8767fb",
+      "title": "笃行2026·企业家画像③ | 朱一明：不赌周期赌长期",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05aW9HUXNWdjdrcFg3UVZYZUxFay1OWXZzRUJXUVRHd1VrVXp5cnRwZ0R0SWNrUWhFWnJNR09ycGFPd1VtOXdUZm9jVUplVkE4ai1QZXQ1X00wdUR3Yk5fdGZLQXRpYjJa?oc=5",
+      "source": "每日经济新闻",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-24T02:58:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "每日经济新闻"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "1226f07a2fe3",
       "title": "北方华创今年新签订单约400亿元居半导体设备商之首 六家设备商2027年订单基本订满",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTWdVamRDOGFvN2ZVSGt4Y3NIS0xsYmphamZEN09sV1lRWFFtTG1XU1V5TWJZUkZ2c3NzeHFIWWdvSUIxU2E3UHJoZm0tTkZnWmlqUjJn?oc=5",
@@ -4213,9 +4431,10 @@
       "ai_summary": "",
       "sources": [
         "东方财富",
-        "新京报"
+        "新京报",
+        "36氪"
       ],
-      "source_count": 2
+      "source_count": 3
     },
     {
       "id": "8f0d3dcca35a",
@@ -4757,9 +4976,10 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "财联社"
+        "财联社",
+        "东方财富"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "0816c20f1e30",
@@ -5983,6 +6203,42 @@
       "source_count": 1
     },
     {
+      "id": "911c4b8e2f05",
+      "title": "ASML to continue expansion plans despite new US bill on China sales",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
+      "source": "Reuters",
+      "tier": "S2",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-22T08:00:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Reuters"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "911c4b8e2f05",
+      "title": "ASML to continue expansion plans despite new US bill on China sales",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
+      "source": "Reuters",
+      "tier": "S2",
+      "region": "US",
+      "sector": "LITH",
+      "pub_at": "2026-12-22T08:00:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Reuters"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "619aeccf1af4",
       "title": "Japan’s Semiconductor Comeback: 10 Firms Driving the Industry’s Return - All About Circuits",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUEQ1dUJTaUZNNnFzWXJjRDg1eFZVZEdVa3d5S0V3S1BUV1RwWVdaZmhxdGpEeTBNZmY4akt4TU14X2duSFZyV1F6dUlYNHdqWFJWQWF3Um1xekltbnRFRG41VnpNMGd5d3AzSkFfbU92Y1h3cDNXUnB0SWJXaXFoU0VVZ0QtOWluX2ZNbzNGb1k5NkdENjFXeXB2dnM3Q0NFUzEtZXlaaVRDZw?oc=5",
@@ -6037,6 +6293,42 @@
       "source_count": 1
     },
     {
+      "id": "55f5fbc063d7",
+      "title": "美国众议院全票通过法案，收紧芯片出口管制",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TE1ibkxGeHJHck9WVzl0cHBSdkhlaTNwVEYwQUtfWC02ZzhjMG5kZHlLczRLd1VtNEhsdER6MzZmcmd0bGZQbXJkYzNMM1ZhZ0VUWGI3Y2Uxd3VQMFVXVm1HbnZtdGl0ckE?oc=5",
+      "source": "纽约时报中文网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-22T08:00:00Z",
+      "score": -1,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "纽约时报中文网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "49efae6f4c8d",
+      "title": "EU expresses regret over U.S. MATCH Act on semiconductor export controls",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckF3SnVPZEp5SHotTWJSYlNFMUo0aTBBajZzVFhFRl9pVnp2VUY5VG9obktreG9kWVhKQkJtU1Jja3BxMExQSXBtMHVOWGVxbC1KR251YW1nOEo5RTBRQ2EwdnFmNmdVWWRET2NnUmpvUGFDOTBXOVExUkVycTRHeXFFcm53WHF1cHh4YmtCSWI5STVoRWlN?oc=5",
+      "source": "EUalive",
+      "tier": "S3",
+      "region": "US",
+      "sector": "REG",
+      "pub_at": "2026-12-22T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "EUalive"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "6ff8c1fcb0fb",
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
@@ -6051,42 +6343,6 @@
       "ai_summary": "",
       "sources": [
         "CNBC"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "911c4b8e2f05",
-      "title": "ASML to continue expansion plans despite new US bill on China sales",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
-      "source": "Reuters",
-      "tier": "S2",
-      "region": "NL",
-      "sector": "LITH",
-      "pub_at": "2026-12-22T07:28:22Z",
-      "score": 3,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "Reuters"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "911c4b8e2f05",
-      "title": "ASML to continue expansion plans despite new US bill on China sales",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
-      "source": "Reuters",
-      "tier": "S2",
-      "region": "US",
-      "sector": "LITH",
-      "pub_at": "2026-12-22T07:28:22Z",
-      "score": 3,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "Reuters"
       ],
       "source_count": 1
     },
@@ -6123,24 +6379,6 @@
       "ai_summary": "",
       "sources": [
         "SOLARZOOM"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "49efae6f4c8d",
-      "title": "EU expresses regret over U.S. MATCH Act on semiconductor export controls",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckF3SnVPZEp5SHotTWJSYlNFMUo0aTBBajZzVFhFRl9pVnp2VUY5VG9obktreG9kWVhKQkJtU1Jja3BxMExQSXBtMHVOWGVxbC1KR251YW1nOEo5RTBRQ2EwdnFmNmdVWWRET2NnUmpvUGFDOTBXOVExUkVycTRHeXFFcm53WHF1cHh4YmtCSWI5STVoRWlN?oc=5",
-      "source": "EUalive",
-      "tier": "S3",
-      "region": "US",
-      "sector": "REG",
-      "pub_at": "2026-12-22T06:07:10Z",
-      "score": 0,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "EUalive"
       ],
       "source_count": 1
     },
@@ -6231,24 +6469,6 @@
       "ai_summary": "",
       "sources": [
         "Anadolu Ajansı"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "55f5fbc063d7",
-      "title": "美国众议院全票通过法案，收紧芯片出口管制",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TE1ibkxGeHJHck9WVzl0cHBSdkhlaTNwVEYwQUtfWC02ZzhjMG5kZHlLczRLd1VtNEhsdER6MzZmcmd0bGZQbXJkYzNMM1ZhZ0VUWGI3Y2Uxd3VQMFVXVm1HbnZtdGl0ckE?oc=5",
-      "source": "纽约时报中文网",
-      "tier": "S3",
-      "region": "CN",
-      "sector": "REG",
-      "pub_at": "2026-12-22T01:42:21Z",
-      "score": -1,
-      "flags": [],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "纽约时报中文网"
       ],
       "source_count": 1
     },
@@ -7215,6 +7435,26 @@
       "source_count": 1
     },
     {
+      "id": "5cd108b3a5fa",
+      "title": "Samsung Seeks Alternatives to Horiba MFCs Amid Supply Shortage - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41Mmw2Q2EzNEJxaVZoRG5CbzFRRm1CamNHWDN2NVpBUGZwWFhMbjNLUThPZ1ZBako1UVRTblh0STdsd1Nidy1QRE9WRUNmVmNhSWFQZ2hFYm5XTmhIaFg2QnRIc1NYbTg?oc=5",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2026-12-18T08:00:00Z",
+      "score": 3,
+      "flags": [
+        "PARTS_TIGHT"
+      ],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "THE ELEC, Korea Electronics Industry Media"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "70999a84907f",
       "title": "英国考虑限制燃气电站收益以改革电力市场机制",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBbk01YjNaTkd4d2I1MnZfMGJMNGExdHJxNlJCZ2Y1eTl1QUNyc0hKdFA5akRoby0wUUdleGtBNXl6cFJEVExHbmdibmZfaDlRclhqbmUyQlQ?oc=5",
@@ -7247,26 +7487,6 @@
       "ai_summary": "",
       "sources": [
         "维度网"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "5cd108b3a5fa",
-      "title": "Samsung Seeks Alternatives to Horiba MFCs Amid Supply Shortage - THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41Mmw2Q2EzNEJxaVZoRG5CbzFRRm1CamNHWDN2NVpBUGZwWFhMbjNLUThPZ1ZBako1UVRTblh0STdsd1Nidy1QRE9WRUNmVmNhSWFQZ2hFYm5XTmhIaFg2QnRIc1NYbTg?oc=5",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "tier": "S3",
-      "region": "JP",
-      "sector": "MFC",
-      "pub_at": "2026-12-17T22:50:56Z",
-      "score": 3,
-      "flags": [
-        "PARTS_TIGHT"
-      ],
-      "kind": "NEWS",
-      "ai_summary": "",
-      "sources": [
-        "THE ELEC, Korea Electronics Industry Media"
       ],
       "source_count": 1
     },
@@ -7737,9 +7957,10 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "Bloomberg.com"
+        "Bloomberg.com",
+        "Bloomberg"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "465adeace08f",
@@ -9149,6 +9370,24 @@
       "source_count": 1
     },
     {
+      "id": "a47e52da81fb",
+      "title": "ISC to Showcase Semiconductor Test Solutions at SEMICON Japan 2026 - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFNzM4dTMtdFJTdDU3VzJ6Z0NIbzJsRXZmdFZLR3BZZHlZM3lKUnBSeFpZQlp5YzhGVEdnVUJhNVVxVlFad0ZuMmxBRURTblJVLTNxNXFLS2YxQ1hsZDkwQ2RocmlDT00?oc=5",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2026-12-04T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "THE ELEC, Korea Electronics Industry Media"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "f1466b05e348",
       "title": "剑桥科技15.2亿元收购苏州鼎芯20%股权 收上交所问询函",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ielhmbGNiUlN5VkI5MFNRZjNONVZIel9MMExUT0l2Mlk0dE9rUkwtREpiTlU3X2p2ejliek9yTWhmSndycUdxZ3RYal8?oc=5",
@@ -9239,6 +9478,24 @@
       "source_count": 1
     },
     {
+      "id": "5bf36cb0b629",
+      "title": "Airbus, ASML, Mistral, SAP, Siemens and 3 others pledge joint European AI projects",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaU9YVDBnZGNnU0tYVjBHLWZLVVZOYUJSQXhRQ2Rndmtfc09GQmloVUo5bnN1M3VxQklORjZNRXFzeElqQmxrUDRxeE1NeHprQkU3R2JvM0NLNTlLeVNzMFN2NGJDVzZySzZUVXlRZURzXzJTSVVObkJRYzVLamtWNDJ0WlhaX2pPcW85djBSeGctQl9JWTVKM25wZjNqYUps?oc=5",
+      "source": "MLQ.ai",
+      "tier": "S3",
+      "region": "US",
+      "sector": "AI_FAB",
+      "pub_at": "2026-12-03T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "MLQ.ai"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "1aee3c3fddd5",
       "title": "[BIS/联邦公报] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
@@ -9271,6 +9528,24 @@
       "ai_summary": "",
       "sources": [
         "キヤノングローバル戦略研究所"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "ac23245137ff",
+      "title": "Fujifilm Completes New Semiconductor Materials Plant in Taiwan - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84eVJJX2gwQzhSUzB3R1h5UE13enRFajlqcmxlWk02eENUMUlwM1B1TjFBdkxMX1VsZ000d052el9TenlpUFpsWHhtSjVGWGRXdGE5REVtcWVoR1JHakVMcVNIdVZfM1U?oc=5",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2026-12-02T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "THE ELEC, Korea Electronics Industry Media"
       ],
       "source_count": 1
     },
