@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01T12:24:55Z",
+  "updated_at": "2027-01-01T16:52:28Z",
   "meta": {
-    "raw_fetched": 338,
-    "total_clusters": 603,
-    "cn_ratio_pct": 54.9,
+    "raw_fetched": 337,
+    "total_clusters": 615,
+    "cn_ratio_pct": 55.0,
     "ai_status": "OFF",
     "sources_status": {
       "GN:CN-LITH": "OK(17)",
       "GN:CN-ETCH": "OK(17)",
-      "GN:CN-DEP": "OK(14)",
-      "GN:CN-MET": "OK(13)",
+      "GN:CN-DEP": "OK(13)",
+      "GN:CN-MET": "OK(12)",
       "GN:CN-CMP": "OK(17)",
       "GN:CN-MFC": "OK(13)",
       "GN:CN-RF_ESC": "OK(18)",
@@ -18,7 +18,7 @@
       "GN:CN-FAB": "OK(18)",
       "GN:CN-AI_FAB": "OK(8)",
       "GN:CN-REG": "OK(18)",
-      "GN:JP-MFC": "OK(9)",
+      "GN:JP-MFC": "OK(10)",
       "GN:JP-MAT": "OK(18)",
       "GN:JP-LITH": "OK(18)",
       "GN:NL-LITH": "OK(17)",
@@ -87,21 +87,21 @@
       "top": "展望2027：三大抓手，锚定国产算力进阶方向"
     },
     "MET": {
-      "count": 8,
-      "cn": 8,
+      "count": 6,
+      "cn": 6,
       "ext": 0,
-      "avg_score": 0.8,
+      "avg_score": 1.0,
       "sum_score": 6,
       "lamp": "G",
       "top": "[华峰测控·池内] 华峰测控关于股份回购实施结果暨股份变动的公告"
     },
     "CMP": {
-      "count": 14,
-      "cn": 14,
+      "count": 11,
+      "cn": 11,
       "ext": 0,
-      "avg_score": 0.6,
-      "sum_score": 9,
-      "lamp": "G",
+      "avg_score": 0.0,
+      "sum_score": 0,
+      "lamp": "Y",
       "top": "华海清科：持股5%以上股东权益变动触及1%刻度"
     },
     "MFC": {
@@ -114,13 +114,13 @@
       "top": "昆泰完成超亿元B轮融资，加速国产磁悬浮分子泵规模化供给"
     },
     "RF_ESC": {
-      "count": 1,
-      "cn": 1,
+      "count": 0,
+      "cn": 0,
       "ext": 0,
-      "avg_score": 3.0,
-      "sum_score": 3,
-      "lamp": "Y",
-      "top": "珂玛科技：拟收购沈阳晶润66.69%股权 公司股票25日复牌"
+      "avg_score": 0.0,
+      "sum_score": 0,
+      "lamp": "N",
+      "top": "近期无 S1/S2 硬事件"
     },
     "OPT": {
       "count": 3,
@@ -132,22 +132,22 @@
       "top": "富创精密：拟公开摘牌收购江苏镨芯12.75%股权"
     },
     "MAT": {
-      "count": 9,
-      "cn": 9,
+      "count": 7,
+      "cn": 7,
       "ext": 0,
-      "avg_score": 2.0,
-      "sum_score": 18,
+      "avg_score": 1.3,
+      "sum_score": 9,
       "lamp": "G",
-      "top": "安集科技：将于2026年12月30日召开2026年第三次临时股东大会"
+      "top": "【调研快报】西安奕材接待中金公司等17家机构调研"
     },
     "FAB": {
-      "count": 4,
-      "cn": 3,
+      "count": 5,
+      "cn": 4,
       "ext": 1,
-      "avg_score": 0.8,
+      "avg_score": 0.6,
       "sum_score": 3,
       "lamp": "Y",
-      "top": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says"
+      "top": "长江存储IPO，中止审核"
     },
     "AI_FAB": {
       "count": 0,
@@ -162,19 +162,55 @@
       "count": 1,
       "cn": 1,
       "ext": 0,
-      "avg_score": -2.0,
-      "sum_score": -2,
+      "avg_score": 3.0,
+      "sum_score": 3,
       "lamp": "Y",
-      "top": "特朗普称不会否决芯片出口管制法案 “可能引发很多问题 但我还是会签”"
+      "top": "中信证券：MATCH法案进一步收紧供给，光刻机供应链国产化加速"
     }
   },
   "items": [
     {
-      "id": "6e1c9102201e",
-      "title": "长江存储IPO中止审核",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGVYckM3M2w4Z3ZzM2RLbWtBWG1sNHlFQWdkSUNhVjZDalgtYkZHSm1FN0lTUEZpV2ppbXRjRHJqWEpEMmNiWG1YUTRxUFBfbWhSOFUza0RXOXFUMHk1ZFpBNDA2N0JWSWs2V2VnTEZlNnVBY1RrMmlUVFJFY1NiWUZxMU4?oc=5",
-      "source": "新浪网",
+      "id": "75f5e04dad57",
+      "title": "EUV Chemically Amplified Resists Market Demand to Accelerate by 2035 as Advanced Chipmakers Expand EUV Use",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0VNNFpVVnduM0FqMUg4UU5XeXNpU1hadnNkSDVVMkRTOUUtQktCVzVFdUprVzVtcE5ENnVHblJTdTRGMm1leGRoRnNiQlhnQVNka1JUQzZ4U1FCV0pzUkpQNm5SWnZsMXQtQi0zUFdpdjY1cGJsS0Y3SThrZmRPd240aHNKOGUxWjRweGVJallsbWhLRlVNVFlDUHIxak40T2xGM1plbF9GeUNRSy1RZDZpXzVmZHVaYnMxZGowaVp1QWF0ZmxHenE4STN4dWdjRlE?oc=5",
+      "source": "IndexBox",
       "tier": "S3",
+      "region": "JP",
+      "sector": "LITH",
+      "pub_at": "2027-01-01T11:56:18Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "IndexBox"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "b81fbcaf0eda",
+      "title": "Vacuum Regeneration Systems Market Forecast Points Higher by 2035 on Semiconductor Capacity Expansion - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3VmaWx3UWM2dFNmMmRGMF9USDJpdzE0TnpIMWEtLVFfRmpWelZ6dmFIRExwazBwQzk0NlhVOWx0YUpscUR5UnZyYmRMbW54X3hETk52RjExTmxyOGdNbS00eTFMcmpFNm9fcHVNU3M0Zm56dWlxaDgteFFMOXYxcDZFaEltY1VucFJwQU9PYllDY1hzUm5tbG5KWmdWR3lpLXpkdDYtZ1dNM3IxRHdsdnBGSk1faEFhTDJXVmd1S3hBTVh6NG43WUVSd01ITW40QXUzaEU5X0NoN0VHVDM5eGEzNl9OQQ?oc=5",
+      "source": "IndexBox",
+      "tier": "S3",
+      "region": "JP",
+      "sector": "MFC",
+      "pub_at": "2027-01-01T11:31:20Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "IndexBox"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "6e1c9102201e",
+      "title": "长江存储IPO，中止审核",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamliU0ZNc3BhZnR2QjNOblFud0M0OUVVNEF6VW4yZk9wWlprd096TXJIT1VpcjRIalBONC1Tc1YwZ09wc2pqUVRQSEVDa3lMM3lrV25WZGZic1E2V1E2b3ZOZjYtbGFhVG5LWjVWam11ekdPVVhZeTVVOG1WQ3lLRDVMQkxQNmxHN2tj?oc=5",
+      "source": "新浪财经",
+      "tier": "S2",
       "region": "CN",
       "sector": "FAB",
       "pub_at": "2027-01-01T10:16:53Z",
@@ -183,14 +219,13 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
+        "新浪财经",
         "新浪网",
-        "凤凰网财经",
-        "凤凰网",
         "搜狐网",
         "观察者网",
         "21财经"
       ],
-      "source_count": 6
+      "source_count": 5
     },
     {
       "id": "48ad5127dea1",
@@ -264,9 +299,10 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "凤凰网财经"
+        "凤凰网财经",
+        "凤凰网"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "b801a11f57f0",
@@ -277,6 +313,24 @@
       "region": "CN",
       "sector": "CMP",
       "pub_at": "2027-01-01T01:10:35Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "b708846b11d4",
+      "title": "【调研快报】西安奕材接待中金公司等17家机构调研",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CQzVrZFQtUHNocWtBOVVtSGRHcTJ2dndmMWl0R0c1R0YxOWFIRFk1dzdWaFRHcWF4b0tSTDZOMGJOdEpFa2lJR05LV0lBdnAxdnVRckF3NDY2a1F5MHlpN0pNaw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "MAT",
+      "pub_at": "2026-12-31T20:45:54Z",
       "score": 0,
       "flags": [],
       "kind": "NEWS",
@@ -488,6 +542,24 @@
       "source_count": 1
     },
     {
+      "id": "d270f086b14b",
+      "title": "SK hynix ASML order adds €6.5bn of DUV lithography scanners - eeNews Europe",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTZ3hRRE9qMEYzbDU1YkF3Wm1VX0N3QldfaFhIZC1pVm1xdzJkdFhaRkQ1Rllncjh0dGstdXY0X0E0T2JuVnlCOV8xS2hoNGYyRk5oVlFxSzJ3Q3p4aGVLWXpHZFE2Qnc?oc=5",
+      "source": "eeNews Europe",
+      "tier": "S3",
+      "region": "NL",
+      "sector": "LITH",
+      "pub_at": "2026-12-31T11:17:55Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "eeNews Europe"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "7528b166825e",
       "title": "华海清科：华夏基金旗下科创半导体ETF持股比例降至5.99%，触及1%刻度",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TQjV6MkFWQ1pneldpX3BtOVE2UGhFSjlfZ3B3ZW9FX3dKLXF6VTdLWHNQV0xCVm55b29NSTIxZUZFV2hPUVFnLW5CS3ZFUzJaeFhLNUFmYzF2ejJndi1OSldyVlZyZw?oc=5",
@@ -575,6 +647,24 @@
       "ai_summary": "",
       "sources": [
         "京报网"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "b355d6452371",
+      "title": "长江存储科创板IPO中止审核 拟募资330亿元",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOU52aU5EcFNVa2VEMnJZR01pQVU1RlpoZDBEdkFYZ21yaUVVYXhoQkR1RDFXbDROamg2NGxLbDV6djU4TXJ3bWR6S2E1OEZoUWhXemhNemJiU0tyOC1rSUZIeDNSS01vLUdhaExfd0c0V0pPT1R3eEl2RWRJX0NqR2x3?oc=5",
+      "source": "新浪网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "FAB",
+      "pub_at": "2026-12-31T10:33:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "新浪网"
       ],
       "source_count": 1
     },
@@ -742,6 +832,24 @@
       "source_count": 1
     },
     {
+      "id": "469732701aac",
+      "title": "12英寸硅片扩产提速，量价回暖与产能竞速并行",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42eWtDYzBvTGtiQk5iYk02ak5FNnRoVGxlT0hJZnpNVVV6Q2p4ZzNkN1N5VDVrY3lpSDFkbnhjajVtMEhTNHd5eUJfV1BERVl6cThqVFIxbWQ5SllWcDVJLUd4OXhJLUFH?oc=5",
+      "source": "南方网",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "MAT",
+      "pub_at": "2026-12-31T07:01:56Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "南方网"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "7db0c51af813",
       "title": "Global Liquid Source Evaporator Market: Precision Injection Upgrades for Semiconductor Deposition & PV Coating",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56R0dWSXFRUGRNZW9QTm1CdkduUERnbWRSR002UDFpSWI4NkVlQ2tGQlFhMGt3MlpTaW1xT0lFZG1kYnlXYUNzSXpISG9MdlcwdG1v?oc=5",
@@ -903,6 +1011,24 @@
       "ai_summary": "",
       "sources": [
         "Reuters"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "7d387905657b",
+      "title": "中信证券：MATCH法案进一步收紧供给，光刻机供应链国产化加速",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVYlJXSWxOU2hhcy1zcVhBcUdocTR2b1FNejlsUVBsMTk3OS1Da2tRZktmZUNMcGZBMXNwWGVmQW5JRllvRUpaM1hsU2JXTE5RVENjMkpCU2pYY1dUUFZiWF9Od3dQZndVdEZXTGxoeVpwdw?oc=5",
+      "source": "东方财富",
+      "tier": "S2",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-31T00:06:00Z",
+      "score": 3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "东方财富"
       ],
       "source_count": 1
     },
@@ -1164,6 +1290,24 @@
       "source_count": 1
     },
     {
+      "id": "d1373944586d",
+      "title": "华海清科(688120.SH)：聘任路新春为公司首席科学家_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13WndFQ3B6eHlyUnRtZXhkQlVES0hOUnNrMlNGendnUEZ2SXZoUWlRNnZ0RWNGZ0JJellmTlZ6Sno4c25ZYmFmUVdtWmFwa0tFZi1fQU5zaHhad2ZsQ3pVc29B?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "CMP",
+      "pub_at": "2026-12-30T13:06:49Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "c4ed0c09da29",
       "title": "华海清科(688120.SH)：选举王同庆担任董事长_公司新闻",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90Tmtrb1hhcEV4Qm90elM5b185cWoxNFlBVVRjaURrVzJ5VEtxNmg5b0JzTU1oTV9CMjhQMXQxYUhra3dFVXItVzlzWklrU0Q5U0NmZmtadkpfSi1wNkZoNjRB?oc=5",
@@ -1304,9 +1448,10 @@
       "kind": "NEWS",
       "ai_summary": "",
       "sources": [
-        "凤凰网财经"
+        "凤凰网财经",
+        "凤凰网"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "9a930c8a0a71",
@@ -2882,6 +3027,24 @@
       "source_count": 2
     },
     {
+      "id": "c45f49460fa5",
+      "title": "特朗普称不会签署晶片出口管制法案“免损中美关系”",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SNHoxbHlwRzdRbzNrVk9oV1F1SWk3S2IzNVNxYXdEeWlCNTdpNGV6aHg5NlVaTWg1RXUwLW11VS0wbGJFUlItQWdicmJROUVoQmhWMjVmMEs1N1JHVW1JSHF5b1hpTVHSAWxBVV95cUxQSEJKSTd3bUk4bGxXVzlrdWFLcW5ESGhhaFpXazRKOEpJOVBJRjZRUkdjREx2dUlEVnZwbEtRYUhvU2gxSGR0c2NFY3pKT2FEWDZxOTdvTmlqTkZnTFhfMDNJeGJGQUVCM3ExRzc?oc=5",
+      "source": "BBC",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "REG",
+      "pub_at": "2026-12-28T03:06:44Z",
+      "score": -1,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "BBC"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "22f18721205b",
       "title": "李斌回应蔚来现身长鑫科技IPO战投名单 认购金额1.58亿",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3NYRnQ1RXNud1Y5VGhSWUx2QnYzUXRkX0tXNGQ4M2plZE9kUU1RM0lBSlJvd3NxMHNTX1dkRnNXbXgyaWJEUWo0b2FjdWFJQ0R6S3d4emlEMVVrOTVaV1FFaV9BYjQ?oc=5",
@@ -3699,12 +3862,12 @@
     {
       "id": "72c65e9d4541",
       "title": "合计157亿元！西安奕材一天官宣两地布局：97亿元新建合肥基地，60亿元扩产武汉基地",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05SXpSMHNQUFZjSDA1SjZROUVvZFdBZkZLaklLUm5BbUEwQ1dBVmFTYzlVVUxFTm9kbmZJWHFRaUVrdDZTYWdRaUYwdXRBMk9rMjJ0ZjBGN1V4S0doTGxqV0d5LVRlQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMXpRNGdaRVpfQmdTaFp3V2s1WHZUVWlKOEFpTUZVanMzSW11bUUzUFk5dE5XclJRengyOTlNeURfVlFUcWpBbkZKaHlpNHRBT1NCcThzdWhVX2Nycl9MRw?oc=5",
       "source": "东方财富",
       "tier": "S2",
       "region": "CN",
       "sector": "MAT",
-      "pub_at": "2026-12-25T14:34:31Z",
+      "pub_at": "2026-12-25T14:38:27Z",
       "score": 3,
       "flags": [],
       "kind": "NEWS",
@@ -4911,6 +5074,24 @@
       "source_count": 1
     },
     {
+      "id": "97e02d88d2f6",
+      "title": "屹唐股份：公司当前国内工厂生产的设备供国内客户",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnekctbUlXWG1JXzliV2dhMXhsN2JRTzMzZnk3TnhHV19OdE8zbmpEOGZyRUJSZUpKak1nSmppTFJvaU56Z3lERk1vT2R2OWszYkNnSEtBRjJvUWNsLWpodw?oc=5",
+      "source": "证券之星",
+      "tier": "S3",
+      "region": "CN",
+      "sector": "CMP",
+      "pub_at": "2026-12-24T08:00:38Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "证券之星"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "68d3f8d8a823",
       "title": "华峰测控：可转债投资者如不符合适当性要求则不能转股",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LNjE0RDJPTUlzdkpZQmR0Y3dRU2NUVnZxaVJadDdRcWNMWkxCdjdQdE5IeGNGclBtNXhYTlo4ZV9xWWRFM0dGTlMyODlxRlZjUUxEMWd6T3hpUTN4aHVseA?oc=5",
@@ -6085,6 +6266,24 @@
       "ai_summary": "",
       "sources": [
         "新京报"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "e0664c9895ad",
+      "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlY4NWxDQ2lXajlkU3FUMVFYSW1WUlRiY1JvN2g1OU94cDRNUnlVU1ptdGFCZGZ6a0RQOVVBNlJ6QVE0UXliemE0N3NxSEtQdlBkVUFUcHNQU21pdHU3ZkF3Z0o3cjBoQnN1Mk5UU1JsbHRmTzF1RFl1MGVZci11RHRMNkJyQ2dqWThyNEh2Y1NQNDVsMmxlQmJLSGVka2p1RFppaXdSQ3lyQmPSAbABQVVfeXFMTzNNZVhBWlNrT1dPNXNxX0JHMlFUT0hHMHVaUkNIVVMxX09HeWtyWUctMTNKbjFHaHJWRVNSYVZJdzk1T1dEaGI0Q1k2R2F2Y1oyYy13eHpXY3RUMXhqXzRuZnExdkxBVjlyb3o2U3RBQWdrNlQ3OGpWdmNqSE9wNENqd09UQWdzVXRkVkMzb195YllZZmJYOWxQR3drM2ZEWjBRcEVOZGhVVkZhTk5HZW8?oc=5",
+      "source": "TechPowerUp",
+      "tier": "S3",
+      "region": "KT",
+      "sector": "FAB",
+      "pub_at": "2026-12-23T08:00:00Z",
+      "score": 0,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "TechPowerUp"
       ],
       "source_count": 1
     },
@@ -8265,6 +8464,24 @@
       "ai_summary": "",
       "sources": [
         "Norton Rose Fulbright"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "2e064bd4b90f",
+      "title": "Applied Materials retreats 5% amid potential China export restrictions (AMAT) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHhmb1FPTlRzVFNzWnBXaFNBa1BzY2tQQm5kTnpOXzNBRzdDdlkxUGpBNmhPTmI1d2xwRFFJM1ZZdllGX1gyQ0RIcl9aUThKTHo0UlRNa0xqUU43MkRXMGVORVIyWWljUHk0dk10a3E3YzB2MDhkYVRNRDZ1a1R4V3h2MEY5bTVvZy1XVTNnajNXeFBUZHFDZzlBdG4tV2JpVUszU1dYY1NNSFN1V00zSFVpT3dOQQ?oc=5",
+      "source": "Seeking Alpha",
+      "tier": "S3",
+      "region": "US",
+      "sector": "DEP",
+      "pub_at": "2026-12-21T08:00:00Z",
+      "score": -3,
+      "flags": [],
+      "kind": "NEWS",
+      "ai_summary": "",
+      "sources": [
+        "Seeking Alpha"
       ],
       "source_count": 1
     },
